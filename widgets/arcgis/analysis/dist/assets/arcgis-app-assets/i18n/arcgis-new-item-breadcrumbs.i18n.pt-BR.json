@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Tipo de credencial: Chave API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Acesso ao Item",
+  "page": "Página: ${page}",
+  "currentPage": "Página atual: ${page}",
+  "privileges": "Privilégios",
+  "itemDetails": "Detalhes do item",
+  "settings": "Configurações",
+  "serviceScope": "Escopo de serviço",
+  "summary": "Resumo"
+}

@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Logontype: API-nøgle",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Elementadgang",
+  "page": "Side: ${page}",
+  "currentPage": "Aktuel side: ${page}",
+  "privileges": "Rettigheder",
+  "itemDetails": "Elementoplysninger",
+  "settings": "Indstillinger",
+  "serviceScope": "Tjenesteomfang",
+  "summary": "Resumé"
+}

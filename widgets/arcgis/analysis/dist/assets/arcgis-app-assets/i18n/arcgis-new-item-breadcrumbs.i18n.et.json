@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Mandaadi tüüp: API-võti",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Juurdepääs üksusele",
+  "page": "Lehekülg: ${page}",
+  "currentPage": "Praegune lehekülg: ${page}",
+  "privileges": "Õigused",
+  "itemDetails": "Üksuse üksikasjad",
+  "settings": "Seaded",
+  "serviceScope": "Teenuse ulatus",
+  "summary": "Kokkuvõte"
+}

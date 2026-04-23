@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Cambiar tipo de inicio de sesión",
+  "chooseLoginType": "Elegir tipo de inicio de sesión",
+  "selectMembers": "Seleccionar miembros",
+  "userDetails": "Detalles del usuario",
+  "reauth": "Reautenticar",
+  "confirmComplete": "Confirmar y completar",
+  "next": "Siguiente",
+  "back": "Atrás",
+  "cancel": "Cancelar",
+  "close": "Cerrar",
+  "changeLogins": "Cambiar inicios de sesión",
+  "acknowledgeImpact": "Reconozco y comprendo el impacto de este cambio.",
+  "propertiesHeading": "Especificar nuevos detalles de inicio de sesión para los siguientes miembros",
+  "chooseFile": "Elegir otro archivo",
+  "mustAcknowledge": "Debe aceptar el impacto de este cambio antes de continuar.",
+  "confirmLeave": {
+    "title": "Cancelar cambios",
+    "message1": "Hay cambios sin guardar.",
+    "message2": "¿Está seguro de que desea cancelar los cambios?",
+    "remain": "Seguir editando",
+    "leave": "Salir sin guardar"
+  },
+  "methodSelection": {
+    "arcgisLogin": "Inicio de sesión de ArcGIS",
+    "chooseLoginModify": "Elegir cómo modificar los inicios de sesión",
+    "changeType": "Cambiar tipo de inicio de sesión",
+    "changeTypeDescription": "Cambie los Id. específicos de la organización entre los inicios de sesión OpenID Connect, SAML o ArcGIS.",
+    "keepType": "Mantener el tipo de inicio de sesión",
+    "keepTypeDescription": "Actualice un Id. de OpenID Connect o SAML y una dirección de correo electrónico sin cambiar el tipo de inicio de sesión.",
+    "currentType": "Tipo de inicio de sesión actual",
+    "newType": "Nuevo tipo de inicio de sesión",
+    "select": "Seleccionar",
+    "newPasswords": "Nuevas contraseñas temporales de inicio de sesión de ArcGIS",
+    "generatePasswords": "Generar contraseñas automáticamente",
+    "enterPasswords": "Introducir nuevas contraseñas",
+    "memberEmails": "Correos electrónicos de los miembros",
+    "specifyEmail": "Especificar una nueva dirección de correo electrónico",
+    "existingEmail": "Usar la dirección de correo electrónico existente",
+    "samlSetting": "Confiar en la configuración del proveedor de identidad SAML",
+    "oidcSetting": "Confiar en la configuración del proveedor de identidad OpenID Connect",
+    "errors": {
+      "loginTypes": "Se deben seleccionar tanto el tipo de inicio de sesión actual como el nuevo."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Método de selección de miembros",
+    "howToSelect": "¿Cómo desea seleccionar a los miembros?",
+    "bulkUpload": "Carga masiva (CSV)",
+    "chooseAFile": "Elija un archivo para cargar en el siguiente paso.",
+    "manualSelection": "Selección manual",
+    "selectMembers": "Seleccione los miembros de una lista en el siguiente paso.",
+    "selectFromFile": "Seleccionar los miembros desde un archivo CSV",
+    "dragDrop": "Arrastre y suelte el archivo o elija en un dispositivo.",
+    "headerInstructions": "El encabezado (primera fila) debe contener los nombres de campo tal y como aparecen a continuación.",
+    "fieldOrder": "El orden de los campos puede variar.",
+    "yourDevice": "Su dispositivo",
+    "downloadTemplate": "Descargar plantilla CSV",
+    "requiredFields": "Campos requeridos",
+    "optionalFields": "Campos opcionales",
+    "excessTitleCsv": "El CSV supera el límite de 5000 miembros",
+    "excessBatchLimit": "Puede actualizar los tipos de inicio de sesión de hasta 5000 miembros por lote.",
+    "excessBodyCsv": "Para procesar más de 5000 miembros, divida su CSV en varios archivos más pequeños y cárguelos por separado.",
+    "excessTitleManual": "La selección supera el límite de 5000 miembros",
+    "excessBodyManual": "Cambie la selección para incluir 5000 miembros o menos.",
+    "learnMore": "Más información",
+    "errors": {
+      "fileType": "Tipo de archivo no válido. Cargue un archivo CSV.",
+      "fileSize": "El tamaño del archivo supera los 500 KB y es posible que no se procese de manera eficiente.",
+      "noMembers": "No se han seleccionado miembros. Seleccione miembros o cargue un archivo CSV para continuar."
+    }
+  },
+  "fieldNames": {
+    "email": "Correo electrónico",
+    "username": "Nombre de usuario de ArcGIS",
+    "password": "Contraseña temporal",
+    "samlId": "Id. de SAML",
+    "oidcId": "Id. de OIDC"
+  },
+  "authentication": {
+    "header": "Se requiere reautenticación",
+    "reauthSteps": "Pasos para la reautenticación",
+    "step1_label": "Paso 1: Iniciar sesión (nueva ventana)",
+    "step1_desc": "Aparecerá una nueva ventana para que inicie sesión.",
+    "step2_label": "Paso 2: Copiar la clave de autenticación",
+    "step2_desc": "Se le proporcionará una clave de autenticación para copiar.",
+    "step3_label": "Paso 3: Pegar la clave de autenticación",
+    "step3_desc": "Introduzca la clave de autenticación para continuar.",
+    "openWindow": "Abrir una nueva ventana para reautenticarse",
+    "authKey": "Clave de autenticación",
+    "paste": "Pegar",
+    "getNewKey": "Generar nueva clave",
+    "hide": "Ocultar",
+    "show": "Mostrar",
+    "errors": {
+      "clipboard": "Error al leer desde el portapapeles",
+      "authKey": "Se requiere una clave de autenticación válida"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Buscar miembros en esta lista",
+    "memberDetails": "Detalles de los miembros para la operación de cambio de proveedor de inicio de sesión",
+    "optional": "(opcional)",
+    "fieldErrors": "Errores de campo",
+    "noErrors": "No hay errores",
+    "noData": "No hay datos disponibles",
+    "noMembersMatch": "No hay miembros que coincidan con sus criterios de búsqueda",
+    "togglePassword": "Alternar visibilidad de la contraseña",
+    "memberCount": "{start} - {end} de {total}",
+    "errors": {
+      "email": "El correo electrónico es obligatorio",
+      "username": "El nombre de usuario de ArcGIS es obligatorio",
+      "password": "La contraseña temporal es obligatoria",
+      "samlId": "El Id. de SAML es obligatorio",
+      "oidcId": "El Id. de OIDC es obligatorio"
+    }
+  },
+  "review": {
+    "heading": "Revisar los cambios",
+    "loginsWillChange": "Las siguientes cuentas cambiarán de {fromLogin} a {toLogin}",
+    "downloadCsv": "Descargar CSV de los cambios",
+    "providerTypes": {
+      "enterprise": "Inicios de sesión SAML",
+      "oidc": "Inicios de sesión de OpenID Connect",
+      "arcgis": "Inicios de sesión de cuentas ArcGIS"
+    }
+  }
+}

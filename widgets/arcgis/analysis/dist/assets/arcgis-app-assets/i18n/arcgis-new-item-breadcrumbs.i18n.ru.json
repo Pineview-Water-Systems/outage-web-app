@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Тип учетных данных: ключ API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Доступ к элементу",
+  "page": "Страница: ${page}",
+  "currentPage": "Текущая страница: ${page}",
+  "privileges": "Права доступа",
+  "itemDetails": "Сведения об элементе",
+  "settings": "Настройки",
+  "serviceScope": "Область применения сервиса",
+  "summary": "Краткая информация"
+}

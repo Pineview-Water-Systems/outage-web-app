@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "arealenhet",
+  "GPBoolean": "Boolean",
+  "GPDouble": "dobbel",
+  "GPLinearUnit": "lineær enhet",
+  "GPLong": "heltall",
+  "GPString": "streng",
+  "GPTimeUnit": "tidsenhet",
+  "doubleType": "dobbel",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} variabler</span>",
+  "enrichmentVariablesType": "berikelse",
+  "falseOption": "False",
+  "header": "Velg variabel",
+  "noFound": "Finner ingen kompatible variabler",
+  "noFoundWithTypes": "Finner ingen kompatible variabler i modellen.<br/>Denne parameteren støtter ${types} variabler.",
+  "search": "Søk i variabler",
+  "trueOption": "True",
+  "variableLabel": "Etikett: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Verdi: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

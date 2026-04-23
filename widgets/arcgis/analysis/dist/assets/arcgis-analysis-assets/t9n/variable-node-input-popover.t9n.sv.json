@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "ytenhet",
+  "GPBoolean": "Boolean",
+  "GPDouble": "dubbel",
+  "GPLinearUnit": "linjär enhet",
+  "GPLong": "heltal",
+  "GPString": "sträng",
+  "GPTimeUnit": "tidsenhet",
+  "doubleType": "dubbel",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} variabler</span>",
+  "enrichmentVariablesType": "berikning",
+  "falseOption": "False",
+  "header": "Välj variabel",
+  "noFound": "Inga kompatibla variabler hittades",
+  "noFoundWithTypes": "Inga kompatibla variabler hittades i modellen.<br/>Den här parametern har stöd för ${types} variabler.",
+  "search": "Sök variabler",
+  "trueOption": "True",
+  "variableLabel": "Etikett: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Värde: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

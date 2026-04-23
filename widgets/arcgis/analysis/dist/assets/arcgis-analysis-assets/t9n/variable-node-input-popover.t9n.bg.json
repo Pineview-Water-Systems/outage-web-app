@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "единица за площ",
+  "GPBoolean": "Boolean",
+  "GPDouble": "двоен",
+  "GPLinearUnit": "линейна мерна единица",
+  "GPLong": "цяло число",
+  "GPString": "низ",
+  "GPTimeUnit": "времева единица",
+  "doubleType": "двоен",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} променливи</span>",
+  "enrichmentVariablesType": "обогатяване",
+  "falseOption": "False",
+  "header": "Изберете променлива",
+  "noFound": "Не са намерени съвместими променливи",
+  "noFoundWithTypes": "В модела не бяха открити съвместими променливи. <br/>Този параметър поддържа ${types} променливи.",
+  "search": "Търсене на променливи",
+  "trueOption": "True",
+  "variableLabel": "Надпис: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Стойност: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

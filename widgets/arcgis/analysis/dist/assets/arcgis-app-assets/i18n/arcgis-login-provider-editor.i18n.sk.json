@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Zmeniť typ prihlasovania",
+  "chooseLoginType": "Vyberte typ prihlasovania",
+  "selectMembers": "Vybrať členov",
+  "userDetails": "Podrobnosti o používateľovi",
+  "reauth": "Znovu autentifikovať",
+  "confirmComplete": "Potvrdiť a dokončiť",
+  "next": "Ďalej",
+  "back": "Späť",
+  "cancel": "Zrušiť",
+  "close": "Zatvoriť",
+  "changeLogins": "Zmeniť prihlasovacie údaje",
+  "acknowledgeImpact": "Beriem na vedomie a rozumiem dôsledkom tejto zmeny.",
+  "propertiesHeading": "Zadajte nové prihlasovacie údaje pre nasledujúcich členov",
+  "chooseFile": "Vyberte iný súbor",
+  "mustAcknowledge": "Pred pokračovaním musíte potvrdiť, že beriete na vedomie dôsledky tejto zmeny.",
+  "confirmLeave": {
+    "title": "Zrušiť zmeny",
+    "message1": "Máte neuložené zmeny.",
+    "message2": "Ste si istý, že chcete zrušiť zmeny?",
+    "remain": "Pokračovať v editácii",
+    "leave": "Ukončiť bez uloženia"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS prihlásenie",
+    "chooseLoginModify": "Vyberte ako upraviť prihlasovanie",
+    "changeType": "Zmeniť typ prihlasovania",
+    "changeTypeDescription": "Zmeňte ID špecifické pre organizáciu medzi prihlásením OpenID Connect ID, SAML alebo ArcGIS.",
+    "keepType": "Zachovať typ prihlasovania",
+    "keepTypeDescription": "Aktualizujte OpenID Connect ID alebo SAML a e-mailovú adresu bez zmeny typu prihlásenia.",
+    "currentType": "Aktuálny typ prihlasovania",
+    "newType": "Nový typ prihlasovania",
+    "select": "Vybrať",
+    "newPasswords": "Dočasné heslá pre nové prihlásenia ArcGIS",
+    "generatePasswords": "Vygenerovať heslá automaticky",
+    "enterPasswords": "Zadať nové heslá",
+    "memberEmails": "E-maily členov",
+    "specifyEmail": "Špecifikovať novú e-mailovú adresu",
+    "existingEmail": "Použiť existujúcu e-mailovú adresu",
+    "samlSetting": "Použiť nastavenia poskytovateľa identity SAML",
+    "oidcSetting": "Použiť nastavenia poskytovateľa identity OpenID Connect",
+    "errors": {
+      "loginTypes": "Musí byť vybraný aktuálny aj nový typ prihlásenia."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Metóda výberu členov",
+    "howToSelect": "Ako chcete vyberať členov?",
+    "bulkUpload": "Hromadné nahrávanie (CSV)",
+    "chooseAFile": "V ďalšom kroku vyberte súbor na nahratie.",
+    "manualSelection": "Manuálny výber",
+    "selectMembers": "V ďalšom kroku vyberte členov zo zoznamu.",
+    "selectFromFile": "Vyberte členov zo súboru CSV",
+    "dragDrop": "Potiahnite a pustite váš súbor alebo ho vyberte z vášho zariadenia.",
+    "headerInstructions": "Hlavička (prvý riadok) by mala obsahovať názvy polí presne tak, ako sú uvedené nižšie.",
+    "fieldOrder": "Poradie polí sa môže líšiť.",
+    "yourDevice": "Vaše zariadenie",
+    "downloadTemplate": "Stiahnuť CSV šablónu",
+    "requiredFields": "Povinné polia",
+    "optionalFields": "Nepovinné polia",
+    "excessTitleCsv": "Súbor CSV presahuje limit 5000 členov",
+    "excessBatchLimit": "V jednej dávke môžete zmeniť typ prihlásenia až pre 5 000 členov.",
+    "excessBodyCsv": "Ak chcete spracovať viac ako 5000 členov, rozdeľte váš CSV súbor na viacero menších súborov a nahrajte ich oddelene.",
+    "excessTitleManual": "Výber presahuje limit 5000 členov",
+    "excessBodyManual": "Zmeňte výber tak, aby obsahoval maximálne 5000 členov.",
+    "learnMore": "Zistiť viac",
+    "errors": {
+      "fileType": "Neplatný typ súboru. Nahrajte súbor CSV.",
+      "fileSize": "Veľkosť súboru presahuje 500 KB a jeho spracovanie nemusí byť efektívne.",
+      "noMembers": "Neboli vybraní žiadni členovia. Pre pokračovanie vyberte členov alebo nahrajte súbor CSV."
+    }
+  },
+  "fieldNames": {
+    "email": "Email",
+    "username": "Používateľské meno ArcGIS",
+    "password": "Dočasné heslo",
+    "samlId": "SAML ID",
+    "oidcId": "OIDC ID"
+  },
+  "authentication": {
+    "header": "Je požadovaná opätovná autentifikácia",
+    "reauthSteps": "Kroky opätovnej autentifikácie",
+    "step1_label": "Krok 1: Prihláste sa (nové okno)",
+    "step1_desc": "Objaví sa nové okno, v ktorom sa prihlásite.",
+    "step2_label": "Krok 2: Skopírujte autentifikačný kľúč",
+    "step2_desc": "Bude vám poskytnutý autentifikačný kľúč na skopírovanie.",
+    "step3_label": "Krok 3: Vložte autentifikačný kľúč",
+    "step3_desc": "Pre pokračovanie zadajte autentifikačný kľúč.",
+    "openWindow": "Otvorte nové okno pre opätovnú autentifikáciu",
+    "authKey": "Autentifikačný kľúč",
+    "paste": "Vložiť",
+    "getNewKey": "Vygenerovať nový kľúč",
+    "hide": "Skryť",
+    "show": "Zobraziť",
+    "errors": {
+      "clipboard": "Nepodarilo sa načítať zo schránky",
+      "authKey": "Je požadovaný platný autentifikačný kľúč"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Vyhľadať členov v tomto zozname",
+    "memberDetails": "Podrobnosti člena pre operáciu zmeny poskytovateľa prihlásenia",
+    "optional": "(voliteľné)",
+    "fieldErrors": "Chyby poľa",
+    "noErrors": "Žiadne chyby",
+    "noData": "Žiadne dostupné dáta",
+    "noMembersMatch": "Žiadny z členov nespĺňa vaše kritéria vyhľadávania",
+    "togglePassword": "Prepnúť viditeľnosť hesla",
+    "memberCount": "{start} - {end} z {total}",
+    "errors": {
+      "email": "Vyžaduje sa e-mail",
+      "username": "Vyžaduje sa používateľské meno ArcGIS",
+      "password": "Vyžaduje sa dočasné heslo",
+      "samlId": "Vyžaduje sa SAML ID",
+      "oidcId": "Vyžaduje sa OIDC ID"
+    }
+  },
+  "review": {
+    "heading": "Skontrolujte zmeny",
+    "loginsWillChange": "Nasledujúce účty sa zmenia z {fromLogin} na {toLogin}",
+    "downloadCsv": "Stiahnuť súbor CSV obsahujúci zmeny",
+    "providerTypes": {
+      "enterprise": "Prihlásenie SAML",
+      "oidc": "Prihlásenie cez OpenID Connect",
+      "arcgis": "Prihlásenie do účtu ArcGIS"
+    }
+  }
+}

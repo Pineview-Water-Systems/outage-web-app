@@ -1,0 +1,12 @@
+{
+  "disconnect": "Від’єднатися від змінної",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} змінні</span>",
+  "falseOption": "False",
+  "overwriteTo": "Перезаписати шар: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "resultType": "Тип результату: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "saveTo": "Вихідне ім'я: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "trueOption": "True",
+  "variableLabel": "Напис: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableNode": "Вузол змінної",
+  "variableVal": "Значення: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

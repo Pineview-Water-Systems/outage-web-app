@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "pinta-alan yksikkö",
+  "GPBoolean": "Boolean",
+  "GPDouble": "kaksoistarkkuuksinen liukuluku",
+  "GPLinearUnit": "lineaarinen yksikkö",
+  "GPLong": "kokonaisluku",
+  "GPString": "merkkijono",
+  "GPTimeUnit": "aikayksikkö",
+  "doubleType": "kaksoistarkkuuksinen liukuluku",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} muuttujaa</span>",
+  "enrichmentVariablesType": "rikastus",
+  "falseOption": "False",
+  "header": "Valitse muuttuja",
+  "noFound": "Yhteensopivia muuttujia ei löytynyt",
+  "noFoundWithTypes": "Mallista ei löytynyt yhteensopivia muuttujia.<br/>Tämä parametri tukee tyypin ${types} muuttujia.",
+  "search": "Etsi muuttujista",
+  "trueOption": "True",
+  "variableLabel": "Tunnusteksti: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Arvo: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

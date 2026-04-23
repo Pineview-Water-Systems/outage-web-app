@@ -1,0 +1,32 @@
+{
+  "created": 1776882710809,
+  "description": "",
+  "id": "0",
+  "modified": 1776895589351,
+  "owner": "pineviewwater",
+  "tags": [],
+  "thumbnail": null,
+  "title": "Interactive Pineview Outages",
+  "type": "Web Experience",
+  "snippet": "",
+  "typeKeywords": [
+    "EXB Experience",
+    "JavaScript",
+    "modified: 1776890897355",
+    "Ready To Use",
+    "status: Published",
+    "template:launchpad",
+    "version:1.20.0",
+    "Web Application",
+    "Web Experience",
+    "Web Mapping Application",
+    "Web Page",
+    "Web Site",
+    "publishVersion:1.20.0"
+  ],
+  "portalUrl": "https://PineViewWater.maps.arcgis.com",
+  "username": "pineviewwater",
+  "name": "Interactive Pineview Outages",
+  "isLocalApp": true,
+  "url": null
+}

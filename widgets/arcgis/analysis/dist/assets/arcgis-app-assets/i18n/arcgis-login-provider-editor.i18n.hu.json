@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Bejelentkezés típusának módosítása",
+  "chooseLoginType": "Bejelentkezés típusának kiválasztása",
+  "selectMembers": "Tagok kiválasztása",
+  "userDetails": "Felhasználó adatai",
+  "reauth": "Újbóli hitelesítés",
+  "confirmComplete": "Megerősítés és végrehajtás",
+  "next": "Tovább",
+  "back": "Vissza",
+  "cancel": "Mégse",
+  "close": "Bezárás",
+  "changeLogins": "Bejelentkezések módosítása",
+  "acknowledgeImpact": "Tudomásul veszem, és tisztában vagyok a módosítás következményeivel.",
+  "propertiesHeading": "Adja meg az új bejelentkezési adatokat a következő tagok számára",
+  "chooseFile": "Válasszon másik fájlt",
+  "mustAcknowledge": "A továbblépés előtt tudomásul kell vennie a módosítás hatását.",
+  "confirmLeave": {
+    "title": "Módosítások elvetése",
+    "message1": "Nem mentett módosításai vannak.",
+    "message2": "Biztosan visszavonja a módosításokat?",
+    "remain": "Szerkesztés folytatása",
+    "leave": "Kilépés mentés nélkül"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS bejelentkezés",
+    "chooseLoginModify": "Válassza ki, hogyan szeretné módosítani a bejelentkezéseket",
+    "changeType": "Bejelentkezés típusának módosítása",
+    "changeTypeDescription": "Módosítsa a szervezetspecifikus azonosítókat az OpenID Connect-azonosító, a SAML- vagy az ArcGIS-bejelentkezések között.",
+    "keepType": "Bejelentkezés típusának megtartása",
+    "keepTypeDescription": "Az OpenID Connect-azonosítót vagy a SAML-azonosítót és az e-mail-címet a bejelentkezési típus módosítása nélkül frissítheti.",
+    "currentType": "Aktuális bejelentkezési típus",
+    "newType": "Új bejelentkezési típus",
+    "select": "Kiválasztás",
+    "newPasswords": "Új ArcGIS-bejelentkezéshez kapcsolódó ideiglenes jelszavak",
+    "generatePasswords": "Jelszavak automatikus létrehozása",
+    "enterPasswords": "Új jelszavak megadása",
+    "memberEmails": "Tagok e-mailjei",
+    "specifyEmail": "Új e-mail-cím megadása",
+    "existingEmail": "Meglévő e-mail-cím használata",
+    "samlSetting": "Támaszkodás a SAML-identitásszolgáltató beállítására",
+    "oidcSetting": "Támaszkodás az OpenID Connect-identitásszolgáltató beállítására",
+    "errors": {
+      "loginTypes": "A bejelentkezés jelenlegi és új típusát is ki kell választani."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Tagkiválasztási metódus",
+    "howToSelect": "Hogyan szeretné kiválasztani a tagokat?",
+    "bulkUpload": "Tömeges feltöltés (CSV)",
+    "chooseAFile": "Válassza ki a feltöltendő fájlt a következő lépésben.",
+    "manualSelection": "Kézi kiválasztás",
+    "selectMembers": "A következő lépésben válasszon ki tagokat egy listából.",
+    "selectFromFile": "Tagok kiválasztása CSV-fájlból",
+    "dragDrop": "Húzza be a fájlt, vagy válassza ki az eszközéről.",
+    "headerInstructions": "A fejlécben (első sor) szerepelniük kell a mezőneveknek pontosan az alábbiakban feltüntetettek szerint.",
+    "fieldOrder": "A mezők sorrendje eltérő lehet.",
+    "yourDevice": "Saját eszköze",
+    "downloadTemplate": "CSV-sablon letöltése",
+    "requiredFields": "Kötelező mezők",
+    "optionalFields": "Opcionális mezők",
+    "excessTitleCsv": "A CSV meghaladja az 5000 tagos korlátot",
+    "excessBatchLimit": "Egy kötegben legfeljebb 5000 tag bejelentkezésének típusát frissítheti.",
+    "excessBodyCsv": "Ha 5000-nél több tagot szeretne feldolgozni, ossza a CSV-t több kisebb fájlra, és töltse fel őket külön-külön.",
+    "excessTitleManual": "A kiválasztás meghaladja az 5000 tagos korlátot",
+    "excessBodyManual": "Módosítsa a kiválasztást, hogy 5000 vagy annál kevesebb tagot tartalmazzon.",
+    "learnMore": "További információ",
+    "errors": {
+      "fileType": "Érvénytelen fájltípus. Kérjük, töltsön fel egy CSV-fájlt.",
+      "fileSize": "A fájlméret meghaladja az 500 KB-ot, és előfordulhat, hogy a fájlt nem lehet hatékonyan feldolgozni.",
+      "noMembers": "Nincsenek kiválasztva tagok. A folytatáshoz válasszon ki tagokat, vagy töltsön fel egy CSV-fájlt."
+    }
+  },
+  "fieldNames": {
+    "email": "E-mail-cím",
+    "username": "ArcGIS-felhasználónév",
+    "password": "Ideiglenes jelszó",
+    "samlId": "SAML-azonosító",
+    "oidcId": "OIDC-azonosító"
+  },
+  "authentication": {
+    "header": "Újbóli hitelesítés szükséges",
+    "reauthSteps": "Újbóli hitelesítés lépései",
+    "step1_label": "1. lépés: Bejelentkezés (új ablak)",
+    "step1_desc": "Megjelenik egy új ablak a bejelentkezéshez.",
+    "step2_label": "2. lépés: Hitelesítési kulcs másolása",
+    "step2_desc": "Kapni fog egy hitelesítési kulcsot, amelyet kimásolhat.",
+    "step3_label": "3. lépés: Hitelesítési kulcs beillesztése",
+    "step3_desc": "A folytatáshoz adja meg a hitelesítési kulcsot.",
+    "openWindow": "Nyisson meg egy új ablakot az újbóli hitelesítéshez",
+    "authKey": "Hitelesítési kulcs",
+    "paste": "Beillesztés",
+    "getNewKey": "Új kulcs létrehozása",
+    "hide": "Elrejtés",
+    "show": "Megjelenítés",
+    "errors": {
+      "clipboard": "Nem sikerült beolvasni a vágólapról",
+      "authKey": "Érvényes hitelesítési kulcs szükséges"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Tagok keresése ebben a listában",
+    "memberDetails": "Tag adatai a bejelentkezési szolgáltató módosítására szolgáló művelethez",
+    "optional": "(opcionális)",
+    "fieldErrors": "Mezőhibák",
+    "noErrors": "Nincsenek hibák",
+    "noData": "Nem áll rendelkezésre adat",
+    "noMembersMatch": "Nincsenek a keresési feltételeknek megfelelő eredmények",
+    "togglePassword": "A jelszó láthatóságának be-/kikapcsolása",
+    "memberCount": "{start} – {end} / {total}",
+    "errors": {
+      "email": "Az e-mail-címet kötelező megadni",
+      "username": "Az ArcGIS-felhasználónév megadása kötelező",
+      "password": "Az ideiglenes jelszó megadása kötelező",
+      "samlId": "A SAML-azonosító megadása kötelező",
+      "oidcId": "Az OIDC-azonosító megadása kötelező"
+    }
+  },
+  "review": {
+    "heading": "Módosítások áttekintése",
+    "loginsWillChange": "A következő fiókok a(z) {fromLogin} bejelentkezésről a(z) {toLogin} bejelentkezésre változnak",
+    "downloadCsv": "Módosításokat tartalmazó CSV letöltése",
+    "providerTypes": {
+      "enterprise": "SAML-bejelentkezések",
+      "oidc": "OpenID Connect-bejelentkezések",
+      "arcgis": "ArcGIS-fiók bejelentkezések"
+    }
+  }
+}

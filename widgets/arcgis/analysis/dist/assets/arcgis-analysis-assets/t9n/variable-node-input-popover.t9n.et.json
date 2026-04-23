@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "pindalaühik",
+  "GPBoolean": "Boolean",
+  "GPDouble": "kahekordne",
+  "GPLinearUnit": "lineaarne mõõtühik",
+  "GPLong": "täisarv",
+  "GPString": "string",
+  "GPTimeUnit": "ajaühik",
+  "doubleType": "kahekordne",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} muutujad</span>",
+  "enrichmentVariablesType": "rikastamine",
+  "falseOption": "False",
+  "header": "Vali muutuja",
+  "noFound": "Võrreldavaid muutujaid ei leitud",
+  "noFoundWithTypes": "Mudelist ei leitud ühtegi sobivat muutujat.<br/>See parameeter toetab ${types} muutujaid.",
+  "search": "Otsi muutujaid",
+  "trueOption": "True",
+  "variableLabel": "Märgis: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Väärtus: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

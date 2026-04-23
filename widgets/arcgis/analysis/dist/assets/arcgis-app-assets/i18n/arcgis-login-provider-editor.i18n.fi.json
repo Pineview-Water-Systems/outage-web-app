@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Muuta kirjautumistyyppiä",
+  "chooseLoginType": "Valitse kirjautumistyyppi",
+  "selectMembers": "Valitse jäsenet",
+  "userDetails": "Käyttäjän tiedot",
+  "reauth": "Todenna uudelleen",
+  "confirmComplete": "Vahvista ja viimeistele",
+  "next": "Seuraava",
+  "back": "Takaisin",
+  "cancel": "Peruuta",
+  "close": "Sulje",
+  "changeLogins": "Muuta kirjautumisia",
+  "acknowledgeImpact": "Hyväksyn ja ymmärrän tämän muutoksen vaikutuksen.",
+  "propertiesHeading": "Määritä uudet kirjautumistiedot seuraaville jäsenille",
+  "chooseFile": "Valitse toinen tiedosto",
+  "mustAcknowledge": "Sinun on hyväksyttävä tämän muutoksen vaikutus ennen jatkamista.",
+  "confirmLeave": {
+    "title": "Peruuta muutokset",
+    "message1": "Sinulla on tallentamattomia muutoksia.",
+    "message2": "Haluatko varmasti peruuttaa muutokset?",
+    "remain": "Jatka muokkausta",
+    "leave": "Poistu tallentamatta"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS-kirjautuminen",
+    "chooseLoginModify": "Valitse, miten kirjautumisia muokataan",
+    "changeType": "Muuta kirjautumistyyppiä",
+    "changeTypeDescription": "Muuta organisaatiokohtaisia tunnuksia OpenID Connect -tunnuksella, SAML:lla tai ArcGISilla kirjautumisten välillä.",
+    "keepType": "Säilytä kirjautumistyyppi",
+    "keepTypeDescription": "Päivitä OpenID Connect -tunnus tai SAML ja sähköpostiosoite muuttamatta kirjautumistyyppiä.",
+    "currentType": "Nykyinen kirjautumistyyppi",
+    "newType": "Uusi kirjautumistyyppi",
+    "select": "Valitse",
+    "newPasswords": "Uudet ArcGIS-kirjautumisen tilapäiset salasanat",
+    "generatePasswords": "Luo salasanat automaattisesti",
+    "enterPasswords": "Anna uudet salasanat",
+    "memberEmails": "Jäsenien sähköpostiosoitteet",
+    "specifyEmail": "Määritä uusi sähköpostiosoite",
+    "existingEmail": "Käytä nykyistä sähköpostiosoitetta",
+    "samlSetting": "Luota SAML-tunnistetietojen toimittajaan -asetus",
+    "oidcSetting": "Luota OpenID Connect -tunnistetietojen toimittajaan -asetus",
+    "errors": {
+      "loginTypes": "Sekä nykyiset että uudet kirjautumistyypit on valittava."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Jäsenen valintamenetelmä",
+    "howToSelect": "Miten haluat valita jäsenet?",
+    "bulkUpload": "Joukkolataus (CSV)",
+    "chooseAFile": "Valitse palveluun ladattava tiedosto seuraavassa vaiheessa.",
+    "manualSelection": "Manuaalinen valinta",
+    "selectMembers": "Valitse jäsenet luettelosta seuraavassa vaiheessa.",
+    "selectFromFile": "Valitse jäsenet CSV-tiedostosta",
+    "dragDrop": "Vedä ja pudota tiedosto tai valitse se laitteelta.",
+    "headerInstructions": "Otsikkorivin (ensimmäinen rivi) tulisi sisältää kenttien nimet juuri sellaisina kuin ne näkyvät alla.",
+    "fieldOrder": "Kenttäjärjestys voi vaihdella.",
+    "yourDevice": "Laitteesi",
+    "downloadTemplate": "Lataa CSV-malli",
+    "requiredFields": "Pakolliset kentät",
+    "optionalFields": "Valinnaiset kentät",
+    "excessTitleCsv": "CSV ylittää 5 000 jäsenen rajan",
+    "excessBatchLimit": "Voit päivittää kerralla enintään 5 000 jäsenen kirjautumistyypit.",
+    "excessBodyCsv": "Jos haluat käsitellä kerralla yli 5 000 jäsentä, jaa CSV useisiin pienempiin tiedostoihin ja lataa ne palveluun erikseen.",
+    "excessTitleManual": "Valinta ylittää 5 000 jäsenen rajan",
+    "excessBodyManual": "Muuta valintaa siten, että se sisältää enintään 5 000 jäsentä.",
+    "learnMore": "Lisätietoja",
+    "errors": {
+      "fileType": "Virheellinen tiedostotyyppi. Lataa CSV-tiedosto uudelleen.",
+      "fileSize": "Tiedoston koko ylittää 500 kt, eikä sitä voida käsitellä tehokkaasti.",
+      "noMembers": "Jäseniä ei ole valittu. Valitse jäsenet tai lataa CSV-tiedosto palveluun, jotta voit jatkaa."
+    }
+  },
+  "fieldNames": {
+    "email": "Sähköpostiosoite",
+    "username": "ArcGIS-käyttäjänimi",
+    "password": "Tilapäinen salasana",
+    "samlId": "SAML-tunnus",
+    "oidcId": "OIDC-tunnus"
+  },
+  "authentication": {
+    "header": "Uudelleentodennus vaaditaan",
+    "reauthSteps": "Uudelleentodennuksen vaiheet",
+    "step1_label": "Vaihe 1: kirjautuminen (uusi ikkuna)",
+    "step1_desc": "Uusi ikkuna avautuu, jotta voit kirjautua sisään.",
+    "step2_label": "Vaihe 2: todennusavaimen kopioiminen",
+    "step2_desc": "Saat todennusavaimen, joka sinun tulee kopioida.",
+    "step3_label": "Vaihe 3: todennusavaimen liittäminen",
+    "step3_desc": "Anna todennusavain, jotta voit jatkaa.",
+    "openWindow": "Avaa uusi ikkuna, jotta voit todentaa uudelleen.",
+    "authKey": "Todennusavain",
+    "paste": "Liitä",
+    "getNewKey": "Luo uusi avain",
+    "hide": "Piilota",
+    "show": "Näytä",
+    "errors": {
+      "clipboard": "Leikepöydältä lukeminen epäonnistui",
+      "authKey": "Kelvollinen todennusavain vaaditaan"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Hae jäseniä luettelosta",
+    "memberDetails": "Jäsentiedot kirjautumisen tarjoajan muutostoiminnolle",
+    "optional": "(valinnainen)",
+    "fieldErrors": "Kenttävirheet",
+    "noErrors": "Ei virheitä",
+    "noData": "Ei tietoja saatavilla",
+    "noMembersMatch": "Ei hakuehtoja vastaavia jäseniä",
+    "togglePassword": "Vaihda salasanan näkyvyys",
+    "memberCount": "{start} – {end}/{total}",
+    "errors": {
+      "email": "Sähköpostiosoite on pakollinen",
+      "username": "ArcGIS-käyttäjätunnus on pakollinen",
+      "password": "Tilapäinen salasana on pakollinen",
+      "samlId": "SAML-tunnus on pakollinen",
+      "oidcId": "OIDC-tunnus on pakollinen"
+    }
+  },
+  "review": {
+    "heading": "Tarkista muutokset",
+    "loginsWillChange": "Seuraavien tilien kirjautuminen {fromLogin} vaihtuu kirjautumiseksi {toLogin}",
+    "downloadCsv": "Lataa muutosten CSV",
+    "providerTypes": {
+      "enterprise": "SAML-kirjautumiset",
+      "oidc": "OpenID Connect -kirjautumiset",
+      "arcgis": "ArcGIS-tilikirjautumiset"
+    }
+  }
+}

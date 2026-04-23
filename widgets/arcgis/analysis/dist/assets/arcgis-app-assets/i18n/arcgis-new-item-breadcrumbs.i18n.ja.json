@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "認証情報タイプ: API キー",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "アイテムのアクセス権",
+  "page": "ページ: ${page}",
+  "currentPage": "現在のページ: ${page}",
+  "privileges": "権限",
+  "itemDetails": "アイテムの詳細",
+  "settings": "設定",
+  "serviceScope": "サービス スコープ",
+  "summary": "サマリー"
+}

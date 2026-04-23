@@ -1,0 +1,12 @@
+{
+  "disconnect": "Katkaise yhteys muuttujaan",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} muuttujaa</span>",
+  "falseOption": "False",
+  "overwriteTo": "Korvaa karttataso: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "resultType": "Tulostyyppi: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "saveTo": "Tulosaineiston nimi: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "trueOption": "True",
+  "variableLabel": "Tunnusteksti: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableNode": "Muuttujan solmu",
+  "variableVal": "Arvo: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

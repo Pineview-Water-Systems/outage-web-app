@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Hitelesítő adatok típusa: API kulcs",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Elemhozzáférés",
+  "page": "Oldal: ${page}",
+  "currentPage": "Aktuális oldal: ${page}",
+  "privileges": "Jogosultságok",
+  "itemDetails": "Elem részletei",
+  "settings": "Beállítások",
+  "serviceScope": "Szolgáltatás hatásköre",
+  "summary": "Összefoglalás"
+}

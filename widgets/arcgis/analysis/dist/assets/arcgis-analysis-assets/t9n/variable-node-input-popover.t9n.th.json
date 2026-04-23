@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "หน่วยเชิงพื้นที่",
+  "GPBoolean": "Boolean",
+  "GPDouble": "ดับเบิล",
+  "GPLinearUnit": "หน่วยเชิงเส้น",
+  "GPLong": "จำนวนเต็ม",
+  "GPString": "สตริง",
+  "GPTimeUnit": "หน่วยเวลา",
+  "doubleType": "ดับเบิล",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} ตัวแปร</span>",
+  "enrichmentVariablesType": "การเพิ่มข้อมูล",
+  "falseOption": "False",
+  "header": "เลือกตัวแปร",
+  "noFound": "ไม่พบตัวแปรที่เข้ากันได้",
+  "noFoundWithTypes": "ไม่พบตัวแปรที่เข้ากันได้ในแบบจำลอง<br/>พารามิเตอร์นี้รองรับ ${types} ตัวแปร",
+  "search": "ค้นหาตัวแปร",
+  "trueOption": "True",
+  "variableLabel": "ป้ายกำกับ: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "ค่า: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

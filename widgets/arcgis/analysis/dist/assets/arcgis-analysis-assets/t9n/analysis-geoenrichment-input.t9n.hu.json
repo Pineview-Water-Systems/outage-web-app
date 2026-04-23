@@ -1,0 +1,8 @@
+{
+  "addVariableLabel": "Változó",
+  "dataSource": "Adatforrás",
+  "enrichmentVarWarning": "Használjon a bemenő réteggel azonos régióból származó bővítési változókat.",
+  "removeItem": "Eltávolítás",
+  "requiredInputMessage": "Legalább egy változót meg kell adni",
+  "variableCount": "Hozzáadott változók (${val})"
+}

@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "unit area",
+  "GPBoolean": "Boolean",
+  "GPDouble": "ganda",
+  "GPLinearUnit": "unit linear",
+  "GPLong": "bilangan bulat",
+  "GPString": "string",
+  "GPTimeUnit": "unit waktu",
+  "doubleType": "ganda",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>variabel ${val}</span>",
+  "enrichmentVariablesType": "pengayaan",
+  "falseOption": "False",
+  "header": "Pilih variabel",
+  "noFound": "Tidak ditemukan variabel yang kompatibel",
+  "noFoundWithTypes": "Tidak ditemukan variabel yang kompatibel dalam model tersebut.<br/>Parameter ini mendukung variabel ${types}.",
+  "search": "Cari variabel",
+  "trueOption": "True",
+  "variableLabel": "Label: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Nilai: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

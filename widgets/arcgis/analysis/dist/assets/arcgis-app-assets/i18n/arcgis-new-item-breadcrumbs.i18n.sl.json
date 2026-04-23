@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Vrsta poverilnic: ključ API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Dostop elementa",
+  "page": "Stran: ${page}",
+  "currentPage": "Trenutna stran: ${page}",
+  "privileges": "Pravice",
+  "itemDetails": "Podrobnosti elementa",
+  "settings": "Nastavitve",
+  "serviceScope": "Domet storitve",
+  "summary": "Povzetek"
+}

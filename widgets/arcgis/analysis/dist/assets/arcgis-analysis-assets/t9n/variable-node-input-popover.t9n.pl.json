@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "jednostka pola powierzchni",
+  "GPBoolean": "Boolean",
+  "GPDouble": "podwójne",
+  "GPLinearUnit": "jednostka liniowa",
+  "GPLong": "liczba całkowita",
+  "GPString": "ciąg znakowy",
+  "GPTimeUnit": "jednostka czasu",
+  "doubleType": "podwójne",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} zmienne</span>",
+  "enrichmentVariablesType": "wzbogacanie",
+  "falseOption": "False",
+  "header": "Wybierz zmienną",
+  "noFound": "Nie znaleziono zgodnych zmiennych",
+  "noFoundWithTypes": "Nie znaleziono zgodnych zmiennych w modelu.<br/>Ten parametr obsługuje zmienne ${types}.",
+  "search": "Wyszukaj zmienne",
+  "trueOption": "True",
+  "variableLabel": "Etykieta: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Wartość: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "로그인 유형 변경",
+  "chooseLoginType": "로그인 유형 선택",
+  "selectMembers": "구성원 선택",
+  "userDetails": "사용자 세부정보",
+  "reauth": "재인증",
+  "confirmComplete": "확인 및 완료",
+  "next": "다음",
+  "back": "뒤로",
+  "cancel": "취소",
+  "close": "닫기",
+  "changeLogins": "로그인 변경",
+  "acknowledgeImpact": "이 변경 사항으로 인한 영향을 승인하고 이해합니다.",
+  "propertiesHeading": "다음 구성원에 대한 새 로그인 세부정보 지정",
+  "chooseFile": "다른 파일 선택",
+  "mustAcknowledge": "진행하기 전에 이 변경 사항으로 인한 영향을 승인해야 합니다.",
+  "confirmLeave": {
+    "title": "변경 사항 취소",
+    "message1": "저장되지 않은 변경 사항이 있습니다.",
+    "message2": "변경 사항을 취소하시겠습니까?",
+    "remain": "계속 편집",
+    "leave": "저장하지 않고 종료"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS 로그인",
+    "chooseLoginModify": "로그인 수정 방법 선택",
+    "changeType": "로그인 유형 변경",
+    "changeTypeDescription": "기관별 ID를 OpenID Connect ID, SAML 또는 ArcGIS 로그인 중에서 변경합니다.",
+    "keepType": "로그인 유형 유지",
+    "keepTypeDescription": "로그인 유형을 변경하지 않고 OpenID Connect ID 또는 SAML 및 이메일 주소를 업데이트합니다.",
+    "currentType": "현재 로그인 유형",
+    "newType": "새 로그인 유형",
+    "select": "선택",
+    "newPasswords": "새 ArcGIS 로그인 임시 비밀번호",
+    "generatePasswords": "자동으로 비밀번호 생성",
+    "enterPasswords": "새 비밀번호 입력",
+    "memberEmails": "구성원 이메일",
+    "specifyEmail": "새 이메일 주소 지정",
+    "existingEmail": "기존 이메일 주소 사용",
+    "samlSetting": "SAML ID 공급자 설정 사용",
+    "oidcSetting": "OpenID Connect ID 공급자 설정 사용",
+    "errors": {
+      "loginTypes": "현재 로그인 유형 및 새 로그인 유형을 모두 선택해야 합니다."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "구성원 선택 방법",
+    "howToSelect": "구성원을 어떻게 선택하시겠습니까?",
+    "bulkUpload": "대량 업로드(CSV)",
+    "chooseAFile": "다음 단계에서 업로드할 파일을 선택하세요.",
+    "manualSelection": "수동 선택",
+    "selectMembers": "다음 단계의 목록에서 구성원를 선택하세요.",
+    "selectFromFile": "CSV 파일에서 구성원 선택",
+    "dragDrop": "파일을 드래그 앤 드롭하거나 기기에서 선택하세요.",
+    "headerInstructions": "헤더(첫 번째 행)에는 필드 이름이 아래 나와 있는 그대로 포함되어야 합니다.",
+    "fieldOrder": "필드 순서는 다를 수 있습니다.",
+    "yourDevice": "내 기기",
+    "downloadTemplate": "CSV 템플릿 다운로드",
+    "requiredFields": "필수 필드",
+    "optionalFields": "선택적 필드",
+    "excessTitleCsv": "CSV가 구성원 한도인 5,000명을 초과함",
+    "excessBatchLimit": "배치당 최대 5,000명의 구성원에 대한 로그인 유형을 업데이트할 수 있습니다.",
+    "excessBodyCsv": "5,000명이 넘는 구성원을 처리하려면 CSV를 여러 작은 파일로 분할하여 개별적으로 업로드하세요.",
+    "excessTitleManual": "선택 항목이 구성원 한도인 5,000명을 초과함",
+    "excessBodyManual": "선택 항목을 5,000명 이하의 구성원으로 변경하세요.",
+    "learnMore": "자세한 정보",
+    "errors": {
+      "fileType": "유효하지 않은 파일 유형입니다. CSV 파일을 업로드하세요.",
+      "fileSize": "파일 크기가 500KB를 초과하여 효율적으로 처리되지 않을 수 있습니다.",
+      "noMembers": "선택된 구성원이 없습니다. 계속하려면 구성원을 선택하거나 CSV 파일을 업로드하세요."
+    }
+  },
+  "fieldNames": {
+    "email": "이메일",
+    "username": "ArcGIS 사용자 이름",
+    "password": "임시 비밀번호",
+    "samlId": "SAML ID",
+    "oidcId": "OIDC ID"
+  },
+  "authentication": {
+    "header": "재인증 필요",
+    "reauthSteps": "재인증 단계",
+    "step1_label": "1단계: 로그인(새 창)",
+    "step1_desc": "로그인할 새 창이 나타납니다.",
+    "step2_label": "2단계: 인증 키 복사",
+    "step2_desc": "복사할 인증 키가 제공됩니다.",
+    "step3_label": "3단계: 인증 키 붙여넣기",
+    "step3_desc": "계속하려면 인증 키를 입력하세요.",
+    "openWindow": "새 창을 열어 재인증",
+    "authKey": "인증 키",
+    "paste": "붙여넣기",
+    "getNewKey": "새 키 생성",
+    "hide": "숨기기",
+    "show": "보기",
+    "errors": {
+      "clipboard": "클립보드에서 읽기 실패",
+      "authKey": "유효한 인증 키 필요"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "이 목록에서 구성원 검색",
+    "memberDetails": "로그인 공급자 변경 작업을 위한 구성원 세부정보",
+    "optional": "(선택 사항)",
+    "fieldErrors": "필드 오류",
+    "noErrors": "오류 없음",
+    "noData": "데이터를 사용할 수 없음",
+    "noMembersMatch": "검색 기준과 일치하는 구성원이 없음",
+    "togglePassword": "비밀번호 표시 여부 전환",
+    "memberCount": "{start} - {end}/{total}",
+    "errors": {
+      "email": "이메일이 필요합니다(필수).",
+      "username": "ArcGIS 사용자 이름은 필수 입력 항목임",
+      "password": "임시 비밀번호는 필수 입력 항목임",
+      "samlId": "SAML ID는 필수 입력 항목임",
+      "oidcId": "OIDC ID는 필수 입력 항목임"
+    }
+  },
+  "review": {
+    "heading": "변경 사항 검토",
+    "loginsWillChange": "다음 계정은 {fromLogin}에서 {toLogin}(으)로 변경됨",
+    "downloadCsv": "변경 사항 CSV 다운로드",
+    "providerTypes": {
+      "enterprise": "SAML 로그인",
+      "oidc": "OpenID Connect 로그인",
+      "arcgis": "ArcGIS 계정 로그인"
+    }
+  }
+}

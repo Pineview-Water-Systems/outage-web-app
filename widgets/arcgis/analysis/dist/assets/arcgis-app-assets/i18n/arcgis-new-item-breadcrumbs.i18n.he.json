@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "סוג אישור: מפתח API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "גישה לפריט",
+  "page": "דף: ${page}",
+  "currentPage": "דף נוכחי: ${page}",
+  "privileges": "הרשאות",
+  "itemDetails": "פרטי פריט",
+  "settings": "הגדרות",
+  "serviceScope": "היקף שירות",
+  "summary": "תקציר"
+}

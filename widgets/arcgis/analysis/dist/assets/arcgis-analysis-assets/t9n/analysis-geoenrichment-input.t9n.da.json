@@ -1,0 +1,8 @@
+{
+  "addVariableLabel": "Variabel",
+  "dataSource": "Datakilde",
+  "enrichmentVarWarning": "Brug berigelsesvariabler fra den samme region som inputlaget.",
+  "removeItem": "Fjern",
+  "requiredInputMessage": "Der kræves mindst én variabel.",
+  "variableCount": "Tilføjede variabler (${val})"
+}

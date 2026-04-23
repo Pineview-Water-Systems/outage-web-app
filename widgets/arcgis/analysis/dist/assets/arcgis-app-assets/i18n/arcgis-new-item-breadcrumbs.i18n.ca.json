@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Tipus de credencial: clau d'API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Accés a elements",
+  "page": "Pàgina: ${page}",
+  "currentPage": "Pàgina actual: ${page}",
+  "privileges": "Permisos",
+  "itemDetails": "Detalls de l'element",
+  "settings": "Configuració",
+  "serviceScope": "Àmbit del servei",
+  "summary": "Resum"
+}

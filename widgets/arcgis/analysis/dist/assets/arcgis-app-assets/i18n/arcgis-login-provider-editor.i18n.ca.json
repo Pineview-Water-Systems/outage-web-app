@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Canvia el tipus d'inici de sessió",
+  "chooseLoginType": "Trieu el tipus d'inici de sessió",
+  "selectMembers": "Seleccioneu els membres",
+  "userDetails": "Detalls de l'usuari",
+  "reauth": "Torna a autenticar",
+  "confirmComplete": "Confirma i completa",
+  "next": "Següent",
+  "back": "Enrere",
+  "cancel": "Cancel·la",
+  "close": "Tanca",
+  "changeLogins": "Canvia els inicis de sessió",
+  "acknowledgeImpact": "Entenc i accepto l'impacte d'aquest canvi.",
+  "propertiesHeading": "Especifiqueu les noves dades d'inici de sessió dels membres següents",
+  "chooseFile": "Trieu un altre fitxer",
+  "mustAcknowledge": "Per continuar, heu d'acceptar l'impacte d'aquest canvi.",
+  "confirmLeave": {
+    "title": "Cancel·la els canvis",
+    "message1": "Teniu canvis sense desar.",
+    "message2": "Segur que voleu cancel·lar els canvis?",
+    "remain": "Continua amb l'edició",
+    "leave": "Surt sense desar"
+  },
+  "methodSelection": {
+    "arcgisLogin": "Inici de sessió de l'ArcGIS",
+    "chooseLoginModify": "Trieu com voleu modificar els inicis de sessió",
+    "changeType": "Canvia el tipus d'inici de sessió",
+    "changeTypeDescription": "Canvieu els ID específics de l'organització entre ID d'OpenID Connect, SAML o inicis de sessió de l'ArcGIS.",
+    "keepType": "Conserva el tipus d'inici de sessió",
+    "keepTypeDescription": "Actualitzeu un ID d'OpenID Connect o SAML i una adreça electrònica sense canviar el tipus d'inici de sessió.",
+    "currentType": "Tipus d'inici de sessió actual",
+    "newType": "Tipus d'inici de sessió nou",
+    "select": "Selecciona",
+    "newPasswords": "Contrasenyes temporals d'inici de sessió de l'ArcGIS noves",
+    "generatePasswords": "Genera les contrasenyes automàticament",
+    "enterPasswords": "Introdueix les contrasenyes noves",
+    "memberEmails": "Adreces electròniques dels membres",
+    "specifyEmail": "Especifica l'adreça electrònica nova",
+    "existingEmail": "Utilitza l'adreça electrònica actual",
+    "samlSetting": "Basa't en la configuració del proveïdor d'identitats SAML",
+    "oidcSetting": "Basa't en la configuració del proveïdor d'identitats d'OpenID Connect",
+    "errors": {
+      "loginTypes": "Cal seleccionar tant els tipus d'inici de sessió actuals com els nous."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Mètode de selecció dels membres",
+    "howToSelect": "Com voleu seleccionar els membres?",
+    "bulkUpload": "Pujada massiva (CSV)",
+    "chooseAFile": "Trieu un fitxer per pujar al pròxim pas.",
+    "manualSelection": "Selecció manual",
+    "selectMembers": "Seleccioneu els membres d'una llista al pas següent.",
+    "selectFromFile": "Seleccioneu els membres d'un fitxer CSV",
+    "dragDrop": "Arrossegueu i deixeu anar el fitxer o trieu-ne un del dispositiu.",
+    "headerInstructions": "La capçalera (primera fila) ha de contenir els noms de camp exactament com es mostren a continuació.",
+    "fieldOrder": "L'ordre dels camps pot variar.",
+    "yourDevice": "El vostre dispositiu",
+    "downloadTemplate": "Baixa la plantilla de CSV",
+    "requiredFields": "Camps necessaris",
+    "optionalFields": "Camps opcionals",
+    "excessTitleCsv": "El CSV supera el límit de 5.000 membres",
+    "excessBatchLimit": "Podeu actualitzar els tipus d'inici de sessió de fins a 5.000 membres per lot.",
+    "excessBodyCsv": "Per processar més de 5.000 membres, dividiu els CSV en diversos fitxers més petits i pugeu-los per separat.",
+    "excessTitleManual": "La selecció supera el límit de 5.000 membres",
+    "excessBodyManual": "Canvieu la selecció per incloure 5.000 membres o menys.",
+    "learnMore": "Més informació",
+    "errors": {
+      "fileType": "Tipus de fitxer no vàlid. Pugeu un fitxer CSV.",
+      "fileSize": "La mida del fitxer és superior a 500 kB i no es pot processar de manera eficient.",
+      "noMembers": "No s'ha seleccionat cap membre. Seleccioneu membres o pugeu un fitxer CSV per continuar."
+    }
+  },
+  "fieldNames": {
+    "email": "Adreça electrònica",
+    "username": "Nom d'usuari de l'ArcGIS",
+    "password": "Contrasenya temporal",
+    "samlId": "ID de SAML",
+    "oidcId": "ID d'OIDC"
+  },
+  "authentication": {
+    "header": "Cal tornar a autenticar",
+    "reauthSteps": "Passos per tornar a autenticar",
+    "step1_label": "Pas 1: inicieu la sessió (finestra nova)",
+    "step1_desc": "Apareixerà una finestra nova perquè inicieu la sessió.",
+    "step2_label": "Pas 2: copieu la clau d'autenticació",
+    "step2_desc": "Se us proporcionarà una clau d'autenticació perquè la copieu.",
+    "step3_label": "Pas 3: enganxeu la clau d'autenticació",
+    "step3_desc": "Per continuar, introduïu la clau d'autenticació.",
+    "openWindow": "Obriu una finestra nova per tornar a autenticar",
+    "authKey": "Clau d'autenticació",
+    "paste": "Enganxa",
+    "getNewKey": "Genera una clau nova",
+    "hide": "Amaga",
+    "show": "Mostra",
+    "errors": {
+      "clipboard": "No s'ha pogut llegir del porta-retalls",
+      "authKey": "Cal una clau d'autenticació vàlida"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Cerca membres en aquesta llista",
+    "memberDetails": "Detalls dels membres per a l'operació de canvi de proveïdor d'inicis de sessió",
+    "optional": "(opcional)",
+    "fieldErrors": "Errors de camp",
+    "noErrors": "Cap error",
+    "noData": "No hi ha dades disponibles",
+    "noMembersMatch": "No hi ha cap membre que coincideixi amb els criteris de cerca",
+    "togglePassword": "Commuta la visibilitat de la contrasenya",
+    "memberCount": "{start} - {end} de {total}",
+    "errors": {
+      "email": "L'adreça electrònica és obligatòria",
+      "username": "El nom d'usuari de l'ArcGIS és obligatori",
+      "password": "La contrasenya temporal és obligatòria",
+      "samlId": "L'ID de SAML és obligatori",
+      "oidcId": "L'ID d'OIDC és obligatori"
+    }
+  },
+  "review": {
+    "heading": "Reviseu els canvis",
+    "loginsWillChange": "Els comptes següents canviaran d'{fromLogin} a {toLogin}",
+    "downloadCsv": "Baixa el CSV dels canvis",
+    "providerTypes": {
+      "enterprise": "inicis de sessió de SAML",
+      "oidc": "inicis de sessió d'OpenID Connect",
+      "arcgis": "inicis de sessió del compte de l'ArcGIS"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "områdeenhed",
+  "GPBoolean": "Boolean",
+  "GPDouble": "dobbelt",
+  "GPLinearUnit": "lineær enhed",
+  "GPLong": "heltal",
+  "GPString": "streng",
+  "GPTimeUnit": "tidsenhed",
+  "doubleType": "dobbelt",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val}-variabler</span>",
+  "enrichmentVariablesType": "berigelse",
+  "falseOption": "False",
+  "header": "Vælg variabel",
+  "noFound": "Der blev ikke fundet nogen kompatible variabler",
+  "noFoundWithTypes": "Der blev ikke fundet nogen kompatible variabler i modellen.<br/>Denne parameter understøtter ${types}-variabler.",
+  "search": "Søgevariabler",
+  "trueOption": "True",
+  "variableLabel": "Etiket: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Værdi: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

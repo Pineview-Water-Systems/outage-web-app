@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "površinska jedinica",
+  "GPBoolean": "Boolean",
+  "GPDouble": "dvostruko",
+  "GPLinearUnit": "linearna jedinica",
+  "GPLong": "celi broj",
+  "GPString": "niska",
+  "GPTimeUnit": "vremenska jedinica",
+  "doubleType": "dvostruko",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} promenljivih</span>",
+  "enrichmentVariablesType": "obogaćivanje",
+  "falseOption": "False",
+  "header": "Izaberi promenljivu",
+  "noFound": "Nisu pronađene kompatibilne promenljive",
+  "noFoundWithTypes": "Nije pronađena nijedna kompatibilna promenljiva u modelu.<br/>Ovaj parametar podržava ${types} promenljive.",
+  "search": "Pretraži promenljive",
+  "trueOption": "True",
+  "variableLabel": "Oznaka: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Vrednost: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Akreditācijas datu veids: API atslēga",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Vienību piekļuve",
+  "page": "Lapa: ${page}",
+  "currentPage": "Pašreizējā lapa: ${page}",
+  "privileges": "Privilēģijas",
+  "itemDetails": "Vienības detaļas",
+  "settings": "Iestatījumi",
+  "serviceScope": "Servisa tvērums",
+  "summary": "Kopsavilkums"
+}

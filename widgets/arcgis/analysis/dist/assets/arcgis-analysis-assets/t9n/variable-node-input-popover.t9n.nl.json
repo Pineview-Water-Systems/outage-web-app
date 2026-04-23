@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "ruimtelijke eenheid",
+  "GPBoolean": "Boolean",
+  "GPDouble": "double",
+  "GPLinearUnit": "lineaire eenheid",
+  "GPLong": "integer",
+  "GPString": "tekenreeks",
+  "GPTimeUnit": "eenheid van tijd",
+  "doubleType": "double",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} variabelen</span>",
+  "enrichmentVariablesType": "verrijking",
+  "falseOption": "False",
+  "header": "Variabele selecteren",
+  "noFound": "Kan geen compatibele variabelen vinden",
+  "noFoundWithTypes": "Kan geen compatibele variabelen vinden in het model.<br/>Deze parameter ondersteunt ${types} variabelen.",
+  "search": "Variabelen zoeken",
+  "trueOption": "True",
+  "variableLabel": "Label: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Waarde: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

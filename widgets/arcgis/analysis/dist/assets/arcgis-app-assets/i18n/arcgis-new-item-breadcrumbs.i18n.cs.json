@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Typ přihlašovacích údajů: Klíč API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Přístup k položce",
+  "page": "Stránka: ${page}",
+  "currentPage": "Aktuální stránka: ${page}",
+  "privileges": "Oprávnění",
+  "itemDetails": "Podrobnosti položky",
+  "settings": "Nastavení",
+  "serviceScope": "Rozsah služby",
+  "summary": "Souhrn"
+}

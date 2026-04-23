@@ -1,0 +1,15 @@
+{
+  "name": "outage-map-widget",
+  "label": "Active Outages",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.20.0",
+  "author": "Pineview Water",
+  "description": "Displays outage work orders and highlights impacted road segments on the map.",
+  "category": "data",
+  "icon": "default",
+  "properties": {
+    "hasConfig": false
+  },
+  "dependency": "jimu-arcgis"
+}

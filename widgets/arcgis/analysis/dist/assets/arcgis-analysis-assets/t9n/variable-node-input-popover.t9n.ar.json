@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "وحدة المساحة",
+  "GPBoolean": "Boolean",
+  "GPDouble": "مزدوج",
+  "GPLinearUnit": "الوحدة الخطية",
+  "GPLong": "عدد صحيح",
+  "GPString": "سلسلة",
+  "GPTimeUnit": "وحدة الوقت",
+  "doubleType": "مزدوج",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} متغيرات</span>",
+  "enrichmentVariablesType": "إثراء",
+  "falseOption": "False",
+  "header": "تحديد متغير",
+  "noFound": "لم يتم العثور على متغيرات متوافقة",
+  "noFoundWithTypes": "لم يتم العثور على متغيرات متوافقة في النموذج.<br/>تدعم هذه المعلمة ${types} متغيرات.",
+  "search": "البحث في المتغيرات",
+  "trueOption": "True",
+  "variableLabel": "التسمية: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "القيمة: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

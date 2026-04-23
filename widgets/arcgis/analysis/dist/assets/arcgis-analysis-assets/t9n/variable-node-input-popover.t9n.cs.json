@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "jednotka plochy",
+  "GPBoolean": "Boolean",
+  "GPDouble": "desetinné číslo s dvojitou přesností",
+  "GPLinearUnit": "délková jednotka",
+  "GPLong": "celé číslo",
+  "GPString": "řetězec",
+  "GPTimeUnit": "jednotka času",
+  "doubleType": "desetinné číslo s dvojitou přesností",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} prom.</span>",
+  "enrichmentVariablesType": "obohacení",
+  "falseOption": "False",
+  "header": "Vybrat proměnnou",
+  "noFound": "Nebyly nalezeny žádné kompatibilní proměnné",
+  "noFoundWithTypes": "V modelu nebyly nalezeny žádné kompatibilní proměnné.<br/>Tento parametr podporuje proměnné ${types}.",
+  "search": "Vyhledat proměnné",
+  "trueOption": "True",
+  "variableLabel": "Popisek: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Hodnota: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

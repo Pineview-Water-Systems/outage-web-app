@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Endre påloggingstype",
+  "chooseLoginType": "Velg påloggingstype",
+  "selectMembers": "Velg medlemmer",
+  "userDetails": "Brukerdetaljer",
+  "reauth": "Autentiser på nytt",
+  "confirmComplete": "Bekreft og fullfør",
+  "next": "Neste",
+  "back": "Tilbake",
+  "cancel": "Avbryt",
+  "close": "Lukk",
+  "changeLogins": "Endre pålogginger",
+  "acknowledgeImpact": "Jeg forstår konsekvensene av denne endringen.",
+  "propertiesHeading": "Angi nye påloggingsdetaljer for følgende medlemmer",
+  "chooseFile": "Velg en annen fil",
+  "mustAcknowledge": "Du må bekrefte at du forstår konsekvensene av denne endringen før du fortsetter.",
+  "confirmLeave": {
+    "title": "Avbryt endringer",
+    "message1": "Du har endringer som ikke er lagret.",
+    "message2": "Er du sikker på at du vil avbryte endringene?",
+    "remain": "Fortsett å redigere",
+    "leave": "Avslutt uten å lagre"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS-pålogging",
+    "chooseLoginModify": "Velg hvordan du endrer pålogginger",
+    "changeType": "Endre påloggingstype",
+    "changeTypeDescription": "Endre organisasjonsspesifikke ID-er mellom OpenID Connect ID-, SAML- og ArcGIS-pålogginger.",
+    "keepType": "Behold påloggingstype",
+    "keepTypeDescription": "Oppdater en OpenID Connect ID eller SAML og e-postadressen uten å endre påloggingstype.",
+    "currentType": "Gjeldende påloggingstype",
+    "newType": "Ny påloggingstype",
+    "select": "Velg",
+    "newPasswords": "Midlertidige passord for ny ArcGIS-pålogging",
+    "generatePasswords": "Generer passord automatisk",
+    "enterPasswords": "Angi nye passord",
+    "memberEmails": "Medlemmenes e-postadresser",
+    "specifyEmail": "Angi ny e-postadresse",
+    "existingEmail": "Bruk eksisterende e-postadresse",
+    "samlSetting": "Bruk identitetsleverandørinnstillingen for SAML",
+    "oidcSetting": "Bruk identitetsleverandørinnstillingen for OpenID Connect",
+    "errors": {
+      "loginTypes": "Både gjeldende og nye påloggingstyper må velges."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Metode for medlemsvalg",
+    "howToSelect": "Hvordan vil du velge medlemmer?",
+    "bulkUpload": "Masseopplasting (CSV)",
+    "chooseAFile": "Velg en fil som skal lastes opp i neste trinn.",
+    "manualSelection": "Manuelt valg",
+    "selectMembers": "Velg medlemmer fra en liste i neste trinn.",
+    "selectFromFile": "Velg medlemmer fra en CSV-fil",
+    "dragDrop": "Dra og slipp filen eller velg fra enheten din.",
+    "headerInstructions": "Overskrift (første rad) må inneholde feltnavnene nøyaktig slik de vises nedenfor.",
+    "fieldOrder": "Feltrekkefølgen kan variere.",
+    "yourDevice": "Din enhet",
+    "downloadTemplate": "Last ned CSV-mal",
+    "requiredFields": "Obligatoriske felter",
+    "optionalFields": "Valgfrie felt",
+    "excessTitleCsv": "CSV overstiger medlemsgrensen på 5000",
+    "excessBatchLimit": "Du kan oppdatere påloggingstyper for opptil 5000 medlemmer per batch.",
+    "excessBodyCsv": "Hvis du vil behandlere flere enn 5000 medlemmer, deler du CSV-filen i flere mindre filer og laster dem opp separat.",
+    "excessTitleManual": "Valget overstiger grensen på 5000 medlemmer",
+    "excessBodyManual": "Endre valget til å omfatte 5000 eller færre medlemmer.",
+    "learnMore": "Mer informasjon",
+    "errors": {
+      "fileType": "Ugyldig filtype. Last opp en CSV-fil.",
+      "fileSize": "Filstørrelsen overstiger 500 KB og blir kanskje ikke behandlet på en effektiv måte.",
+      "noMembers": "Ingen medlemmer er valgt. Velg medlemmer eller last opp en CSV-fil for å fortsette."
+    }
+  },
+  "fieldNames": {
+    "email": "E-post",
+    "username": "ArcGIS-brukernavn",
+    "password": "Midlertidig passord",
+    "samlId": "SAML ID",
+    "oidcId": "OIDC ID"
+  },
+  "authentication": {
+    "header": "Ny autentisering er påkrevd",
+    "reauthSteps": "Trinn for ny autentisering",
+    "step1_label": "Trinn 1: Logg på (nytt vindu)",
+    "step1_desc": "Det vises et nytt vindu som du kan logge på i.",
+    "step2_label": "Trinn 2: Kopier autentiseringsnøkkelen",
+    "step2_desc": "Du får en autentiseringsnøkkel du må kopiere.",
+    "step3_label": "Trinn 3: Lim inn autentiseringsnøkkelen",
+    "step3_desc": "Angi autentiseringsnøkkelen for å fortsette.",
+    "openWindow": "Åpne et nytt vindu for å autentisere på nytt.",
+    "authKey": "Godkjenningsnøkkel",
+    "paste": "Lim inn",
+    "getNewKey": "Generer ny nøkkel",
+    "hide": "Skjul",
+    "show": "Vis",
+    "errors": {
+      "clipboard": "Kan ikke lese fra utklippstavlen",
+      "authKey": "En gyldig autentiseringnøkkel er påkrevd"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Søk etter medlemmer i denne listen",
+    "memberDetails": "Medlemsdetaljer for å endre påloggingsleverandør",
+    "optional": "(valgfritt)",
+    "fieldErrors": "Feltfeil",
+    "noErrors": "Ingen feil",
+    "noData": "Ingen data tilgjengelig",
+    "noMembersMatch": "Ingen medlemmer samsvarer med søkekriteriene",
+    "togglePassword": "Slå passordsynlighet av/på",
+    "memberCount": "{start} - {end} av {total}",
+    "errors": {
+      "email": "E-post er obligatorisk",
+      "username": "ArcGIS-brukernavn er obligatorisk",
+      "password": "Midlertidig passord er obligatorisk",
+      "samlId": "SAML ID er obligatorisk",
+      "oidcId": "OIDC ID er obligatorisk"
+    }
+  },
+  "review": {
+    "heading": "Gjennomgå endringene",
+    "loginsWillChange": "Følgende kontoer endres fra {fromLogin} til {toLogin}",
+    "downloadCsv": "Last ned CSV med endringer",
+    "providerTypes": {
+      "enterprise": "SAML-pålogginger",
+      "oidc": "OpenID Connect-pålogginger",
+      "arcgis": "ArcGIS-kontopålogginger"
+    }
+  }
+}

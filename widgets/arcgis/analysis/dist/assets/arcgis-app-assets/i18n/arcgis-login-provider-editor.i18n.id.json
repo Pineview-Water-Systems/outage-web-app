@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Ubah jenis login",
+  "chooseLoginType": "Pilih jenis login",
+  "selectMembers": "Pilih anggota",
+  "userDetails": "Detail pengguna",
+  "reauth": "Autentikasi ulang",
+  "confirmComplete": "Konfirmasikan dan selesaikan",
+  "next": "Selanjutnya",
+  "back": "Kembali",
+  "cancel": "Batalkan",
+  "close": "Tutup",
+  "changeLogins": "Ubah login",
+  "acknowledgeImpact": "Saya mengakui dan memahami dampak dari perubahan ini.",
+  "propertiesHeading": "Tentukan detail login baru untuk anggota berikut",
+  "chooseFile": "Pilih file yang berbeda",
+  "mustAcknowledge": "Anda harus mengonfirmasi bahwa Anda memahami dampak perubahan ini sebelum melanjutkan.",
+  "confirmLeave": {
+    "title": "Batalkan perubahan",
+    "message1": "Anda memiliki perubahan yang belum disimpan.",
+    "message2": "Anda yakin ingin membatalkan perubahan?",
+    "remain": "Terus mengedit",
+    "leave": "Keluar tanpa menyimpan"
+  },
+  "methodSelection": {
+    "arcgisLogin": "Login ArcGIS",
+    "chooseLoginModify": "Pilih cara mengubah login",
+    "changeType": "Ubah jenis login",
+    "changeTypeDescription": "Ubah ID khusus organisasi antara login OpenID Connect ID, SAML, atau ArcGIS.",
+    "keepType": "Pertahankan jenis login",
+    "keepTypeDescription": "Perbarui OpenID Connect ID atau SAML dan alamat email tanpa mengubah jenis login.",
+    "currentType": "Jenis login saat ini",
+    "newType": "Jenis login baru",
+    "select": "Pilih",
+    "newPasswords": "Kata sandi sementara login ArcGIS baru",
+    "generatePasswords": "Buat kata sandi secara otomatis",
+    "enterPasswords": "Masukkan kata sandi baru",
+    "memberEmails": "Email anggota",
+    "specifyEmail": "Tentukan alamat email baru",
+    "existingEmail": "Gunakan alamat email yang ada",
+    "samlSetting": "Bergantung pada pengaturan penyedia identitas SAML.",
+    "oidcSetting": "Bergantung pada pengaturan penyedia identitas OpenID Connect",
+    "errors": {
+      "loginTypes": "Jenis login saat ini dan yang baru harus dipilih."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Metode pemilihan anggota",
+    "howToSelect": "Bagaimana Anda ingin memilih anggota?",
+    "bulkUpload": "Unggahan massal (CSV)",
+    "chooseAFile": "Pilih file yang akan diunggah pada langkah berikutnya.",
+    "manualSelection": "Pemilihan manual",
+    "selectMembers": "Pada langkah berikutnya, pilih anggota dari daftar.",
+    "selectFromFile": "Pilih anggota dari file CSV",
+    "dragDrop": "Seret dan letakkan file atau pilih dari perangkat Anda",
+    "headerInstructions": "Header (baris pertama) harus berisi nama kolom persis seperti yang ditampilkan di bawah.",
+    "fieldOrder": "Urutan kolom dapat berbeda-beda.",
+    "yourDevice": "Perangkat Anda",
+    "downloadTemplate": "Unggah template CSV",
+    "requiredFields": "Kolom yang wajib diisi",
+    "optionalFields": "Kolom opsional",
+    "excessTitleCsv": "CSV melebihi batas anggota 5.000",
+    "excessBatchLimit": "Anda dapat memperbarui jenis login untuk maksimal 5.000 anggota per batch.",
+    "excessBodyCsv": "Untuk memproses lebih dari 5.000 anggota, pisahkan file CSV Anda menjadi beberapa file yang lebih kecil dan unggah secara terpisah.",
+    "excessTitleManual": "Pemilihan melebihi batas 5.000 anggota",
+    "excessBodyManual": "Ubah pemilihan untuk menyertakan 5.000 anggota atau kurang.",
+    "learnMore": "Pelajari selengkapnya",
+    "errors": {
+      "fileType": "Jenis berkas tidak valid. Harap unggah file CSV.",
+      "fileSize": "Ukuran file melebihi 500 KB dan mungkin tidak dapat diproses secara efisien.",
+      "noMembers": "Tidak ada anggota yang dipilih. Pilih anggota atau unggah file CSV untuk melanjutkan."
+    }
+  },
+  "fieldNames": {
+    "email": "Email",
+    "username": "Nama pengguna ArcGIS",
+    "password": "Kata sandi sementara",
+    "samlId": "ID SAML",
+    "oidcId": "ID OIDC"
+  },
+  "authentication": {
+    "header": "Diperlukan autentikasi ulang",
+    "reauthSteps": "Langkah-langkah autentikasi ulang",
+    "step1_label": "Langkah 1: Masuk (jendela baru)",
+    "step1_desc": "Jendela baru akan ditampilkan untuk Anda masuk.",
+    "step2_label": "Langkah 2: Salin kunci autentikasi",
+    "step2_desc": "Anda akan diberikan kunci autentikasi untuk disalin.",
+    "step3_label": "Langkah 3: Tempel kunci autentikasi",
+    "step3_desc": "Masukkan kunci autentikasi untuk melanjutkan.",
+    "openWindow": "Buka jendela baru untuk melakukan autentikasi ulang",
+    "authKey": "Kunci autentikasi",
+    "paste": "Tempel",
+    "getNewKey": "Buat kunci baru",
+    "hide": "Sembunyikan",
+    "show": "Tampilkan",
+    "errors": {
+      "clipboard": "Gagal membaca dari clipboard",
+      "authKey": "Diperlukan kunci autentikasi yang valid"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Cari anggota dalam daftar ini",
+    "memberDetails": "Detail anggota untuk operasi ubah penyedia login",
+    "optional": "(opsional)",
+    "fieldErrors": "Kesalahan kolom",
+    "noErrors": "Tidak ada kesalahan",
+    "noData": "Data tidak tersedia",
+    "noMembersMatch": "Tidak ada anggota yang cocok dengan kriteria pencarian",
+    "togglePassword": "Alihkan visibilitas kata sandi",
+    "memberCount": "{start} - {end} dari {total}",
+    "errors": {
+      "email": "Email wajib diisi",
+      "username": "Nama pengguna ArcGIS diperlukan",
+      "password": "Kata sandi sementara diperlukan",
+      "samlId": "ID SAML diperlukan",
+      "oidcId": "ID OIDC diperlukan"
+    }
+  },
+  "review": {
+    "heading": "Tinjau perubahan",
+    "loginsWillChange": "Akun berikut akan berubah dari {fromLogin} menjadi {toLogin}",
+    "downloadCsv": "Unduh CSV perubahan",
+    "providerTypes": {
+      "enterprise": "Login SAML",
+      "oidc": "Login OpenID Connect",
+      "arcgis": "Login akun ArcGIS"
+    }
+  }
+}

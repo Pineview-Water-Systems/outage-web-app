@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "تغيير نوع تسجيل الدخول",
+  "chooseLoginType": "اختيار نوع تسجيل الدخول",
+  "selectMembers": "تحديد الأعضاء",
+  "userDetails": "تفاصيل المستخدم",
+  "reauth": "إعادة المصادقة",
+  "confirmComplete": "تأكيد وإكمال",
+  "next": "التالي",
+  "back": "رجوع",
+  "cancel": "إلغاء الأمر",
+  "close": "إغلاق",
+  "changeLogins": "تغيير عمليات تسجيل الدخول",
+  "acknowledgeImpact": "أقر وأتفهم تأثير هذا التغيير.",
+  "propertiesHeading": "تحديد تفاصيل تسجيل دخول جديدة للأعضاء التاليين",
+  "chooseFile": "اختيار ملف مختلف",
+  "mustAcknowledge": "يجب الإقرار بمعرفة تأثير هذا التغيير قبل المتابعة.",
+  "confirmLeave": {
+    "title": "إلغاء التغييرات",
+    "message1": "لديك تغييرات غير محفوظة.",
+    "message2": "هل أنت متأكد من رغبتك في إلغاء التغييرات؟",
+    "remain": "متابعة التحرير",
+    "leave": "الخروج دون حفظ"
+  },
+  "methodSelection": {
+    "arcgisLogin": "تسجيل الدخول إلى ArcGIS",
+    "chooseLoginModify": "اختر كيفية تعديل عمليات تسجيل الدخول",
+    "changeType": "تغيير نوع تسجيل الدخول",
+    "changeTypeDescription": "تغيير معرفات المؤسسة ما بين معرف OpenID Connect أو عمليات تسجيل دخول إلى SAML أو ArcGIS",
+    "keepType": "استمرار نوع تسجيل الدخول",
+    "keepTypeDescription": "تحديث معرف OpenID Connect أو SAML وعنوان البريد الإلكتروني بدون تغيير نوع تسجيل الدخول.",
+    "currentType": "نوع تسجيل الدخول الحالي",
+    "newType": "نوع تسجيل الدخول الجديد",
+    "select": "تحديد",
+    "newPasswords": "كلمات مرور مؤقتة جديدة لتسجيل دخول إلى ArcGIS",
+    "generatePasswords": "إنشاء كلمات مرور تلقائيًا",
+    "enterPasswords": "أدخل كلمات مرور جديدة",
+    "memberEmails": "البريد الإلكتروني للأعضاء",
+    "specifyEmail": "حدد عنوان بريد إلكتروني جديد",
+    "existingEmail": "استخدم عنوان البريد الإلكتروني الحالي",
+    "samlSetting": "الاعتماد على إعداد موفر الهوية SAML",
+    "oidcSetting": "الاعتماد على إعداد موفر هوية OpenID Connect",
+    "errors": {
+      "loginTypes": "لا بد من تحديد كلتا نوعي تسجيل الدخول الجديد والحالي."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "طريقة اختيار الأعضاء",
+    "howToSelect": "كيف تريد تحديد الأعضاء؟",
+    "bulkUpload": "تحميل مجمع (CSV)",
+    "chooseAFile": "اختر ملف لتحميله في الخطوة التالية.",
+    "manualSelection": "اختيار يدوي",
+    "selectMembers": "حدد الأعضاء من القائمة الموجودة في الخطوة التالية.",
+    "selectFromFile": "حدد الأعضاء من ملف CSV",
+    "dragDrop": "اسحب ملفك وأفلته أو اختر من جهازك.",
+    "headerInstructions": "يجب أن يحتوي العنوان (الصف الأول) على أسماء الحقول بالضبط كما هي مدرجة أدناه.",
+    "fieldOrder": "قد يختلف ترتيب الحقل.",
+    "yourDevice": "جهازك",
+    "downloadTemplate": "تنزيل قالب CSV",
+    "requiredFields": "الحقول المطلوبة",
+    "optionalFields": "الحقول الاختيارية",
+    "excessTitleCsv": "يتجاوز CSV حد 5,000 المسموح به للأعضاء",
+    "excessBatchLimit": "يمكنك تحديث أنواع تسجيل الدخول لما يصل إلى 5,000 عضو لكل دفعة.",
+    "excessBodyCsv": "لمعالجة أكثر من 5,000 عضو، قم بتقسيم CSV إلى عدة ملفات أصغر حجمًا وتحميلها كل على حدة.",
+    "excessTitleManual": "يتجاوز الاختيار حد 5,000 المسموح به للأعضاء",
+    "excessBodyManual": "تغيير الاختيار ليشمل 5,000 عضوًا أو أقل.",
+    "learnMore": "تعرّف على المزيد",
+    "errors": {
+      "fileType": "نوع ملف غير صالح. يرجى تحميل ملف CSV.",
+      "fileSize": "يتجاوز حجم الملف 500 كيلو بايت وقد لا يمكن معالجته بكفاءة.",
+      "noMembers": "لم يتم تحديد أي أعضاء. يرجى تحديد الأعضاء أو تحميل ملف CSV للمتابعة."
+    }
+  },
+  "fieldNames": {
+    "email": "البريد الإلكتروني",
+    "username": "اسم مستخدم ArcGIS",
+    "password": "كلمة سر مؤقتة",
+    "samlId": "معرف SAML",
+    "oidcId": "معرف OIDC"
+  },
+  "authentication": {
+    "header": "إعادة المصادقة مطلوبة",
+    "reauthSteps": "خطوات إعادة المصادقة",
+    "step1_label": "الخطوة 1: تسجيل الدخول (نافذة جديدة)",
+    "step1_desc": "ستظهر نافذة جديدة لك لتسجيل الدخول.",
+    "step2_label": "الخطوة 2: نسخ مفتاح المصادقة",
+    "step2_desc": "ستحصل على مفتاح المصادقة لنسخه.",
+    "step3_label": "الخطوة 3: لصق مفتاح المصادقة",
+    "step3_desc": "أدخل مفتاح المصادقة للمتابعة.",
+    "openWindow": "افتح نافذة جديدة لإعادة المصادقة",
+    "authKey": "مفتاح المصادقة",
+    "paste": "لصق",
+    "getNewKey": "إنشاء مفتاح جديد",
+    "hide": "إخفاء",
+    "show": "إظهار",
+    "errors": {
+      "clipboard": "فشل القراءة من الحافظة",
+      "authKey": "مطلوب مفتاح مصادقة صالح"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "البحث عن أعضاء في هذه القائمة",
+    "memberDetails": "تفاصيل الأعضاء لتغيير عملية موفر تسجيل الدخول",
+    "optional": "(اختياري)",
+    "fieldErrors": "أخطاء الحقول",
+    "noErrors": "لا توجد أخطاء",
+    "noData": "لا تتوفر أي بيانات",
+    "noMembersMatch": "لا يوجد أعضاء مطابقين لمعايير البحث",
+    "togglePassword": "تبديل رؤية كلمة السر",
+    "memberCount": "{start} - {end} من {total}",
+    "errors": {
+      "email": "البريد الإلكتروني مطلوب",
+      "username": "اسم المستخدم في ArcGIS (مطلوب)",
+      "password": "مطلوب كلمة سر مؤقتة",
+      "samlId": "مطلوب معرف SAML",
+      "oidcId": "مطلوب معرف OIDC"
+    }
+  },
+  "review": {
+    "heading": "الاطلاع على التغييرات",
+    "loginsWillChange": "ستتغير الحسابات التالية من {fromLogin} إلى {toLogin}",
+    "downloadCsv": "تنزيل CSV للتغييرات",
+    "providerTypes": {
+      "enterprise": "عمليات تسجيل الدخول إلى SAML",
+      "oidc": "عمليات تسجيل الدخول إلى OpenID Connect",
+      "arcgis": "عمليات تسجيل الدخول إلى حساب ArcGIS"
+    }
+  }
+}

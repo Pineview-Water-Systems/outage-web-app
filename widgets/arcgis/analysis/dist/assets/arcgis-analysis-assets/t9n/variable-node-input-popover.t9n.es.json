@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "unidad de área",
+  "GPBoolean": "Boolean",
+  "GPDouble": "doble",
+  "GPLinearUnit": "unidad lineal",
+  "GPLong": "entero",
+  "GPString": "cadena de caracteres",
+  "GPTimeUnit": "unidad de tiempo",
+  "doubleType": "doble",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} variables</span>",
+  "enrichmentVariablesType": "enriquecimiento",
+  "falseOption": "False",
+  "header": "Seleccionar variable",
+  "noFound": "No se encontró ninguna variable compatible",
+  "noFoundWithTypes": "No se encontraron variables compatibles en el modelo. <br/>Este parámetro admite ${types} variables.",
+  "search": "Buscar variables",
+  "trueOption": "True",
+  "variableLabel": "Etiqueta: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Valor: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

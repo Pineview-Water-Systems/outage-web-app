@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "одиниця вимірювання площі",
+  "GPBoolean": "Boolean",
+  "GPDouble": "подвійний",
+  "GPLinearUnit": "лінійна одиниця",
+  "GPLong": "ціле число",
+  "GPString": "рядок",
+  "GPTimeUnit": "одиниця часу",
+  "doubleType": "подвійний",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} змінні</span>",
+  "enrichmentVariablesType": "збагачення",
+  "falseOption": "False",
+  "header": "Вибрати змінну",
+  "noFound": "Сумісні змінні не знайдено",
+  "noFoundWithTypes": "У моделі не знайдено сумісні змінні.<br/>Цей параметр підтримує змінні типу ${types}.",
+  "search": "Шукати змінні",
+  "trueOption": "True",
+  "variableLabel": "Напис: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Значення: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

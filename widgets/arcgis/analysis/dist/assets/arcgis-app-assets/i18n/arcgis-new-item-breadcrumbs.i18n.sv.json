@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Typ av autentiseringsuppgifter: API-nyckel",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Objektåtkomst",
+  "page": "Sida: ${page}",
+  "currentPage": "Aktuell sida: ${page}",
+  "privileges": "Behörighet",
+  "itemDetails": "Objektinformation",
+  "settings": "Inställningar",
+  "serviceScope": "Tjänstens omfång",
+  "summary": "Sammanfattning"
+}

@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "unidade aérea",
+  "GPBoolean": "Boolean",
+  "GPDouble": "duplo",
+  "GPLinearUnit": "unidade linear",
+  "GPLong": "inteiro",
+  "GPString": "string",
+  "GPTimeUnit": "unidade de tempo",
+  "doubleType": "duplo",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} variáveis</span>",
+  "enrichmentVariablesType": "enriquecimento",
+  "falseOption": "False",
+  "header": "Selecionar variável",
+  "noFound": "Nenhuma variável compatível encontrada",
+  "noFoundWithTypes": "Não foram encontradas variáveis ​​compatíveis no modelo.<br/>Este parâmetro suporta variáveis ${types}.",
+  "search": "Variáveis ​​de pesquisa",
+  "trueOption": "True",
+  "variableLabel": "Rótulo: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Valor: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

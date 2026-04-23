@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Тип облікових даних: ключ API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Доступ до елемента",
+  "page": "Сторінка: ${page}",
+  "currentPage": "Поточна сторінка: ${page}",
+  "privileges": "Права",
+  "itemDetails": "Детальна інформація про елемент",
+  "settings": "Налаштування",
+  "serviceScope": "Охоплення сервісу",
+  "summary": "Короткий опис"
+}

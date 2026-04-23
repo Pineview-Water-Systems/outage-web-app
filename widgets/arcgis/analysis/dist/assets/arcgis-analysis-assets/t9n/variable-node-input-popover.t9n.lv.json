@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "teritorijas vienība",
+  "GPBoolean": "Boolean",
+  "GPDouble": "dubults",
+  "GPLinearUnit": "lineārā mērvienība",
+  "GPLong": "vesels skaitlis",
+  "GPString": "virkne",
+  "GPTimeUnit": "laika vienība",
+  "doubleType": "dubults",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} mainīgie</span>",
+  "enrichmentVariablesType": "bagātināšana",
+  "falseOption": "False",
+  "header": "Izvēlēties mainīgo",
+  "noFound": "Saderīgi mainīgie netika atrasti",
+  "noFoundWithTypes": "Modelī netika atrastas saderīgi mainīgie.<br/>Šis parametrs atbalsta ${types} mainīgos.",
+  "search": "Meklēt mainīgos",
+  "trueOption": "True",
+  "variableLabel": "Kartes teksts: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Vērtība: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

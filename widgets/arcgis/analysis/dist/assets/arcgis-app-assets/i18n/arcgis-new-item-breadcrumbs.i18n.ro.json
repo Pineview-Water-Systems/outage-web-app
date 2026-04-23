@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Tip de acreditare: cheie API",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Acces element",
+  "page": "Pagina: ${page}",
+  "currentPage": "Pagina curentă: ${page}",
+  "privileges": "Privilegii",
+  "itemDetails": "Detalii elemente",
+  "settings": "Setări",
+  "serviceScope": "Domeniul serviciului",
+  "summary": "Rezumat"
+}

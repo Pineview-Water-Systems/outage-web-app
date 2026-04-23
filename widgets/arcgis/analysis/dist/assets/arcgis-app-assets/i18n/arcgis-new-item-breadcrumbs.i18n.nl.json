@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Type verificatie-item: API-sleutel",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Itemtoegang",
+  "page": "Pagina: ${page}",
+  "currentPage": "Huidige pagina: ${page}",
+  "privileges": "Machtigingen",
+  "itemDetails": "Itemdetails",
+  "settings": "Instellingen",
+  "serviceScope": "Reikwijdte service",
+  "summary": "Samenvatting"
+}

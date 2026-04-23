@@ -1,0 +1,12 @@
+{
+  "disconnect": "Putuskan koneksi dari variabel",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>Variabel ${val}</span>",
+  "falseOption": "False",
+  "overwriteTo": "Timpa layer: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "resultType": "Jenis hasil: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "saveTo": "Nama output: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "trueOption": "True",
+  "variableLabel": "Label: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableNode": "Node variabel",
+  "variableVal": "Nilai: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "alansal birim",
+  "GPBoolean": "Boolean",
+  "GPDouble": "hassas ondalık sayı",
+  "GPLinearUnit": "doğrusal birim",
+  "GPLong": "tamsayı",
+  "GPString": "dizgi",
+  "GPTimeUnit": "zaman birimi",
+  "doubleType": "hassas ondalık sayı",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} değişkenleri</span>",
+  "enrichmentVariablesType": "zenginleştirme",
+  "falseOption": "False",
+  "header": "Değişken seç",
+  "noFound": "Uyumlu değişken bulunamadı",
+  "noFoundWithTypes": "Modelde uyumlu değişken bulunamadı.<br/>Bu parametre ${types} değişkenlerini destekler.",
+  "search": "Değişken ara",
+  "trueOption": "True",
+  "variableLabel": "Etiket: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Değer: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

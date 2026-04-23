@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Alterar tipo de login",
+  "chooseLoginType": "Alterar tipo de login",
+  "selectMembers": "Selecionar membros",
+  "userDetails": "Detalhes do usuário",
+  "reauth": "Reautenticar",
+  "confirmComplete": "Confirmar e completar",
+  "next": "Avançar",
+  "back": "Voltar",
+  "cancel": "Cancelar",
+  "close": "Fechar",
+  "changeLogins": "Alterar logins",
+  "acknowledgeImpact": "Reconheço e compreendo o impacto desta alteração.",
+  "propertiesHeading": "Especifique os novos dados de login para os seguintes membros",
+  "chooseFile": "Escolha um arquivo diferente",
+  "mustAcknowledge": "Você deve estar ciente do impacto dessa alteração antes de prosseguir.",
+  "confirmLeave": {
+    "title": "Cancelar alterações",
+    "message1": "Você tem alterações não salvas.",
+    "message2": "Tem certeza de que deseja cancelar as alterações?",
+    "remain": "Continuar editando",
+    "leave": "Sair sem salvar"
+  },
+  "methodSelection": {
+    "arcgisLogin": "Login do ArcGIS",
+    "chooseLoginModify": "Escolha como modificar os logins",
+    "changeType": "Alterar tipo de login",
+    "changeTypeDescription": "Alterar IDs específicos da organização entre logins OpenID Connect ID, SAML ou ArcGIS.",
+    "keepType": "Manter tipo de login",
+    "keepTypeDescription": "Atualize um ID OpenID Connect ou SAML e um endereço de e-mail sem alterar o tipo de login.",
+    "currentType": "Tipo de login atual",
+    "newType": "Novo tipo de login",
+    "select": "Selecionar",
+    "newPasswords": "Novas senhas temporárias de login do ArcGIS",
+    "generatePasswords": "Gere senhas automaticamente",
+    "enterPasswords": "Insira novas senhas",
+    "memberEmails": "E-mails de membros",
+    "specifyEmail": "Especifique o novo endereço de e-mail.",
+    "existingEmail": "Use o endereço de e-mail existente",
+    "samlSetting": "Confie na configuração do provedor de identidade SAML",
+    "oidcSetting": "Confie na configuração do provedor de identidade OpenID Connect",
+    "errors": {
+      "loginTypes": "É necessário selecionar tanto o tipo de login atual quanto o novo."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Método de seleção de membros",
+    "howToSelect": "Como você deseja selecionar os membros?",
+    "bulkUpload": "Envio em lote (CSV)",
+    "chooseAFile": "Escolha um arquivo para enviar na próxima etapa.",
+    "manualSelection": "Seleção manual",
+    "selectMembers": "Na próxima etapa, selecione os membros de uma lista.",
+    "selectFromFile": "Selecionar membros de um arquivo CSV",
+    "dragDrop": "Arraste e solte seu arquivo ou escolha no seu dispositivo.",
+    "headerInstructions": "O cabeçalho (primeira linha) deve conter nomes de campo exatamente como eles aparecem abaixo.",
+    "fieldOrder": "A ordem dos campos pode variar.",
+    "yourDevice": "Seu dispositivo",
+    "downloadTemplate": "Baixar modelo de CSV",
+    "requiredFields": "Campos exigidos",
+    "optionalFields": "Campos opcionais",
+    "excessTitleCsv": "A conta CSV ultrapassou o limite de 5.000 membros",
+    "excessBatchLimit": "Você pode atualizar os tipos de login para até 5.000 membros por lote.",
+    "excessBodyCsv": "Para processar mais de 5.000 membros, divida seu arquivo CSV em vários arquivos menores e faça o envio deles separadamente.",
+    "excessTitleManual": "A seleção ultrapassou o limite de 5.000 membros",
+    "excessBodyManual": "Altere a seleção para incluir 5.000 membros ou menos.",
+    "learnMore": "Saiba mais",
+    "errors": {
+      "fileType": "Tipo de arquivo inválido. Carregue o arquivo CSV.",
+      "fileSize": "O tamanho do arquivo excede 500 KB e pode não ser processado de forma eficiente.",
+      "noMembers": "Nenhum membro selecionado. Selecione os membros ou envie um arquivo CSV para continuar."
+    }
+  },
+  "fieldNames": {
+    "email": "E-mail",
+    "username": "Nome de usuário do ArcGIS",
+    "password": "Senha temporária",
+    "samlId": "SAML ID",
+    "oidcId": "ID OIDC"
+  },
+  "authentication": {
+    "header": "É necessária a reautenticação",
+    "reauthSteps": "Etapas de reautenticação",
+    "step1_label": "Etapa 1: iniciar sessão (nova janela)",
+    "step1_desc": "Uma nova janela será aberta para que você efetue o login.",
+    "step2_label": "Etapa 2: copiar a chave de autenticação",
+    "step2_desc": "Você receberá uma chave de autenticação para copiar.",
+    "step3_label": "Etapa 3: colar a chave de autenticação",
+    "step3_desc": "Insira a chave de autenticação para continuar.",
+    "openWindow": "Abra uma nova janela para autenticar novamente",
+    "authKey": "Chave de autenticação",
+    "paste": "Colar",
+    "getNewKey": "Gerar nova chave",
+    "hide": "Ocultar",
+    "show": "Mostrar",
+    "errors": {
+      "clipboard": "Falha ao ler da área de transferência",
+      "authKey": "É necessária uma chave de autenticação válida"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Procure por membros nesta lista",
+    "memberDetails": "Detalhes do membro para operação de alteração do provedor de login",
+    "optional": "(opcional)",
+    "fieldErrors": "Erros do campo",
+    "noErrors": "Nenhum erro",
+    "noData": "Nenhum dado disponível",
+    "noMembersMatch": "Nenhum membro corresponde aos seus critérios de pesquisa",
+    "togglePassword": "Alternar visibilidade da senha",
+    "memberCount": "{start} - {end} de {total}",
+    "errors": {
+      "email": "Um e-mail é exigido",
+      "username": "É necessário ter um nome de usuário do ArcGIS",
+      "password": "É necessário fornecer uma senha temporária",
+      "samlId": "É necessário o ID SAML",
+      "oidcId": "É necessário o ID OIDC"
+    }
+  },
+  "review": {
+    "heading": "Analise as alterações.",
+    "loginsWillChange": "As seguintes contas serão alteradas de {fromLogin} para {toLogin}",
+    "downloadCsv": "Baixe o arquivo CSV com as alterações",
+    "providerTypes": {
+      "enterprise": "Logins SAML",
+      "oidc": "Login do OpenID Connect",
+      "arcgis": "Logins de contas do ArcGIS"
+    }
+  }
+}

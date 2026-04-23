@@ -1,0 +1,16 @@
+{
+  "apiCredentialType": "Tunnistetietotyyppi: API-avain",
+  "oauthUserCredentialType": "Credential type: OAuth 2.0 (User authentication)",
+  "oauthAppCredentialType": "Credential type: OAuth 2.0 (App authentication)",
+  "publicEmbed": "Public application",
+  "scriptSpecific": "Private application",
+  "allPrivileges": "Private application that impersonates you",
+  "itemAccess": "Kohteen käyttöoikeus",
+  "page": "Sivu: ${page}",
+  "currentPage": "Nykyinen sivu: ${page}",
+  "privileges": "Valtuudet",
+  "itemDetails": "Kohteen tiedot",
+  "settings": "Asetukset",
+  "serviceScope": "Palvelun soveltamisala",
+  "summary": "Yhteenveto"
+}

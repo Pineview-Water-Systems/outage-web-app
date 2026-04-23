@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Oturum açma türünü değiştir",
+  "chooseLoginType": "Oturum açma türünü seç",
+  "selectMembers": "Üyeleri seç",
+  "userDetails": "Kullanıcı bilgileri",
+  "reauth": "Yeniden kimlik doğrula",
+  "confirmComplete": "Onayla ve tamamla",
+  "next": "İleri",
+  "back": "Geri",
+  "cancel": "İptal",
+  "close": "Kapat",
+  "changeLogins": "Oturum açmayı değiştir",
+  "acknowledgeImpact": "Bu değişikliğin etkisini kabul ediyor ve anlıyorum.",
+  "propertiesHeading": "Aşağıdaki üyeler için yeni oturum açma bilgilerini belirtin",
+  "chooseFile": "Farklı bir dosya seç",
+  "mustAcknowledge": "Devam etmeden önce bu değişikliğin etkisini kabul etmelisiniz.",
+  "confirmLeave": {
+    "title": "Değişiklikleri iptal edin",
+    "message1": "Kaydedilmemiş değişiklikleriniz var.",
+    "message2": "Değişiklikleri iptal etmek istediğinize emin misiniz?",
+    "remain": "Düzenlemeye devam et",
+    "leave": "Kaydetmeden çık"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS oturumu açma",
+    "chooseLoginModify": "Oturum açmaları nasıl değiştireceğinizi seçin",
+    "changeType": "Oturum açma türünü değiştir",
+    "changeTypeDescription": "OpenID Connect ID, SAML veya ArcGIS oturum açma bilgileri arasında kuruluşa özgü kimlikleri değiştirin.",
+    "keepType": "Oturum açma türünü koru",
+    "keepTypeDescription": "OpenID Connect kimliğini veya SAML ve e-posta adresini, oturum açma türünü değiştirmeden güncelleyin.",
+    "currentType": "Geçerli oturum açma türü",
+    "newType": "Yeni oturum açma türü",
+    "select": "Seç",
+    "newPasswords": "Yeni ArcGIS oturum açma geçici parolaları",
+    "generatePasswords": "Parolaları otomatik olarak oluştur",
+    "enterPasswords": "Yeni parolalar gir",
+    "memberEmails": "Üye e-postaları",
+    "specifyEmail": "Yeni e-posta adresini belirt",
+    "existingEmail": "Mevcut e-posta adresini kullan",
+    "samlSetting": "SAML kimlik sağlayıcı ayarına güven",
+    "oidcSetting": "OpenID Connect kimlik sağlayıcı ayarına güven",
+    "errors": {
+      "loginTypes": "Hem geçerli hem de yeni oturum açma türleri seçilmelidir."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Üye seçim yöntemi",
+    "howToSelect": "Üyeleri nasıl seçmek istiyorsunuz?",
+    "bulkUpload": "Toplu yükleme (CSV)",
+    "chooseAFile": "Bir sonraki adımda yüklenecek dosyayı seçin.",
+    "manualSelection": "Manuel seçim",
+    "selectMembers": "Bir sonraki adımda listeden üyeler seçin.",
+    "selectFromFile": "Üyeleri CSV dosyasından seçin",
+    "dragDrop": "Dosyanızı sürükleyip bırakın veya cihazınızdan seçin.",
+    "headerInstructions": "Başlık (ilk satır) alan adlarını tam olarak aşağıda göründüğü gibi içermelidir.",
+    "fieldOrder": "Alan sırası farklı olabilir.",
+    "yourDevice": "Cihazınız",
+    "downloadTemplate": "CSV şablonunu indir",
+    "requiredFields": "Gerekli alanlar",
+    "optionalFields": "İsteğe bağlı alanlar",
+    "excessTitleCsv": "CSV 5000 üye sınırını aşıyor",
+    "excessBatchLimit": "Her seferinde en fazla 5000 üye için oturum açma türlerini güncelleyebilirsiniz.",
+    "excessBodyCsv": "5000'den fazla üyeyi işlemek için CSV dosyanızı birden fazla küçük dosyaya bölün ve bunları ayrı ayrı yükleyin.",
+    "excessTitleManual": "Seçim 5000 üye sınırını aşıyor",
+    "excessBodyManual": "Seçimi 5000 veya daha az üyeyi içerecek şekilde değiştirin.",
+    "learnMore": "Daha fazla bilgi",
+    "errors": {
+      "fileType": "Geçersiz dosya türü. Lütfen bir CSV dosyası yükleyin.",
+      "fileSize": "Dosya boyutu 500 KB'yi aşıyor ve verimli bir şekilde işlenemeyebilir.",
+      "noMembers": "Seçili üye yok. Devam etmek için üyeleri seçin veya bir CSV dosyası yükleyin."
+    }
+  },
+  "fieldNames": {
+    "email": "E-posta",
+    "username": "ArcGIS kullanıcı adı",
+    "password": "Geçici parola",
+    "samlId": "SAML kimliği",
+    "oidcId": "OIDC kimliği"
+  },
+  "authentication": {
+    "header": "Yeniden kimlik doğrulama gerekli",
+    "reauthSteps": "Yeniden kimlik doğrulama adımları",
+    "step1_label": "Adım 1: Giriş yapın (yeni pencere)",
+    "step1_desc": "Oturum açmanız için yeni bir pencere açılacaktır.",
+    "step2_label": "Adım 2: Kimlik doğrulama anahtarını kopyalayın",
+    "step2_desc": "Kopyalamanız için size bir kimlik doğrulama anahtarı verilecektir.",
+    "step3_label": "Adım 3: Kimlik doğrulama anahtarını yapıştırın",
+    "step3_desc": "Devam etmek için kimlik doğrulama anahtarını girin.",
+    "openWindow": "Yeniden kimlik doğrulamak için yeni bir pencere açın",
+    "authKey": "Kimlik doğrulama anahtarı",
+    "paste": "Yapıştır",
+    "getNewKey": "Yeni anahtar oluşturun",
+    "hide": "Gizle",
+    "show": "Göster",
+    "errors": {
+      "clipboard": "Panodan okunamadı",
+      "authKey": "Geçerli bir kimlik doğrulama anahtarı gereklidir"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Bu listede üye ara",
+    "memberDetails": "Değişiklik oturumu açma sağlayıcısı işlemi için üye bilgileri",
+    "optional": "(isteğe bağlı)",
+    "fieldErrors": "Alan hataları",
+    "noErrors": "Hata yok",
+    "noData": "Kullanılabilir veri yok",
+    "noMembersMatch": "Hiçbir üye arama kriterlerinizle eşleşmiyor",
+    "togglePassword": "Parola görünürlüğünü aç/kapat",
+    "memberCount": "{start} - {end} / {total}",
+    "errors": {
+      "email": "E-posta gereklidir",
+      "username": "ArcGIS kullanıcı adı gerekli",
+      "password": "Geçici parola gerekli",
+      "samlId": "SAML kimliği gerekli",
+      "oidcId": "OIDC kimliği gerekli"
+    }
+  },
+  "review": {
+    "heading": "Değişiklikleri incele",
+    "loginsWillChange": "Aşağıdaki hesaplar {fromLogin}'den {toLogin}'ye değiştirilecektir",
+    "downloadCsv": "Değişiklikler CSV'sini indir",
+    "providerTypes": {
+      "enterprise": "SAML oturum açma bilgileri",
+      "oidc": "OpenID Connect oturum açma bilgileri",
+      "arcgis": "ArcGIS hesabı oturum açma bilgileri"
+    }
+  }
+}

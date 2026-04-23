@@ -1,0 +1,20 @@
+{
+  "GPArealUnit": "plošná jednotka",
+  "GPBoolean": "Boolean",
+  "GPDouble": "double",
+  "GPLinearUnit": "dĺžková jednotka",
+  "GPLong": "celé číslo",
+  "GPString": "reťazec",
+  "GPTimeUnit": "časová jednotka",
+  "doubleType": "double",
+  "enrichVariable": "<span style='font-weight: var(--calcite-font-weight-normal)'>${val} premenné</span>",
+  "enrichmentVariablesType": "obohatenie",
+  "falseOption": "False",
+  "header": "Vyberte premennú",
+  "noFound": "Žiadne kompatibilné premenné sa nenašli",
+  "noFoundWithTypes": "V modeli neboli nájdené žiadne kompatibilné premenné.<br/>Tento parameter podporuje premenné ${types}.",
+  "search": "Vyhľadať premenné",
+  "trueOption": "True",
+  "variableLabel": "Vrstva: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>",
+  "variableVal": "Hodnota: <span style='font-weight: var(--calcite-font-weight-normal)'>${val}</span>"
+}

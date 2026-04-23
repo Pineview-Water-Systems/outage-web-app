@@ -1,0 +1,128 @@
+{
+  "dialogHeading": "Mainīt pieteikšanās veidu",
+  "chooseLoginType": "Izvēlēties pieteikšanās veidu",
+  "selectMembers": "Izvēlēties dalībniekus",
+  "userDetails": "Lietotāja informācija",
+  "reauth": "Atkārtota autentifikācija",
+  "confirmComplete": "Apstiprināt un pabeigt",
+  "next": "Nākošais",
+  "back": "Atpakaļ",
+  "cancel": "Atcelt",
+  "close": "Aizvērt",
+  "changeLogins": "Mainīt pieteikšanās veidu",
+  "acknowledgeImpact": "Es piekrītu un saprotu šo izmaiņu ietekmi.",
+  "propertiesHeading": "Norādiet jaunus pieteikšanās datus šādiem dalībniekiem",
+  "chooseFile": "Izvēlēties citu failu",
+  "mustAcknowledge": "Pirms turpināt, Jums jāapzinās šo izmaiņu ietekme.",
+  "confirmLeave": {
+    "title": "Atcelt izmaiņas",
+    "message1": "Jums ir nesaglabātas izmaiņas.",
+    "message2": "Vai tiešām vēlaties atcelt izmaiņas?",
+    "remain": "Turpināt rediģēšanu",
+    "leave": "Aizvērt nesaglabājot"
+  },
+  "methodSelection": {
+    "arcgisLogin": "ArcGIS pieteikšanās",
+    "chooseLoginModify": "Izvēlieties, kā modificēt pieteikšanās informāciju",
+    "changeType": "Mainīt pieteikšanās veidu",
+    "changeTypeDescription": "Mainīt organizācijai specifiskos identifikatorus starp OpenID Connect ID, SAML vai ArcGIS pieteikšanās veidiem.",
+    "keepType": "Saglabāt pieteikšanās veidu",
+    "keepTypeDescription": "Atjaunināt OpenID Connect ID vai SAML identifikatoru un e-pasta adresi, nemainot pieteikšanās veidu.",
+    "currentType": "Esošais pieteikšanās veids",
+    "newType": "Jauns pieteikšanās veids",
+    "select": "Izvēlēties",
+    "newPasswords": "Jaunas ArcGIS pieteikšanās pagaidu paroles",
+    "generatePasswords": "Automātiski ģenerēt paroles",
+    "enterPasswords": "Ievadīt jaunas paroles",
+    "memberEmails": "Lietotāju e-pasti",
+    "specifyEmail": "Precizēt jaunu e-pasta adresi",
+    "existingEmail": "Izmantot esošu e-pasta adresi",
+    "samlSetting": "Paļauties uz SAML identitātes nodrošinātāja iestatījumu",
+    "oidcSetting": "Paļauties uz OpenID Connect identitātes nodrošinātāja iestatījumu",
+    "errors": {
+      "loginTypes": "Jāatlasa gan pašreizējais, gan jaunais pieteikšanās veids."
+    }
+  },
+  "memberSelection": {
+    "selectionMethod": "Dalībnieku atlases metode",
+    "howToSelect": "Kā Jūs vēlaties atlasīt dalībniekus?",
+    "bulkUpload": "Masveida augšupielāde (CSV)",
+    "chooseAFile": "Nākamajā darbībā izvēlieties augšupielādējamo failu.",
+    "manualSelection": "Manuāla atlase",
+    "selectMembers": "Nākamajā darbībā atlasiet dalībniekus no saraksta.",
+    "selectFromFile": "Atlasīt dalībniekus no CSV faila",
+    "dragDrop": "Velciet un nometiet failu vai izvēlieties no savas ierīces.",
+    "headerInstructions": "Galvenē (pirmajā rindā) jābūt norādītajiem lauku nosaukumiem tieši tā, kā tie ir redzami zemāk.",
+    "fieldOrder": "Lauku secība var atšķirties.",
+    "yourDevice": "Jūsu ierīce",
+    "downloadTemplate": "Lejupielādēt CSV veidni",
+    "requiredFields": "Obligāti aizpildāmie lauki",
+    "optionalFields": "Izvēles lauki",
+    "excessTitleCsv": "CSV pārsniedz 5000 dalībnieku ierobežojumu",
+    "excessBatchLimit": "Katrā augšupielādē var atjaunināt pieteikšanās veidus līdz pat 5000 dalībniekiem.",
+    "excessBodyCsv": "Lai apstrādātu vairāk nekā 5000 dalībnieku, sadaliet CSV failu vairākos mazākos failos un augšupielādējiet tos atsevišķi.",
+    "excessTitleManual": "Atlasītais dalībnieku skaits pārsniedz 5000 dalībnieku ierobežojumu",
+    "excessBodyManual": "Mainiet atlasi, lai iekļautu 5000 vai mazāk dalībnieku.",
+    "learnMore": "Uzzināt vairāk",
+    "errors": {
+      "fileType": "Nederīgs faila veids. Lūdzu, augšupielādējiet CSV failu.",
+      "fileSize": "Faila lielums pārsniedz 500 KB, un, iespējams, tas netiks efektīvi apstrādāts.",
+      "noMembers": "Neviens dalībnieks nav atlasīts. Lūdzu, atlasiet dalībniekus vai augšupielādējiet CSV failu, lai turpinātu."
+    }
+  },
+  "fieldNames": {
+    "email": "E-pasts",
+    "username": "ArcGIS lietotājvārds",
+    "password": "Pagaidu parole",
+    "samlId": "SAML ID",
+    "oidcId": "OIDC ID"
+  },
+  "authentication": {
+    "header": "Nepieciešama atkārtota autentifikācija",
+    "reauthSteps": "Atkārtotas autentifikācijas darbības",
+    "step1_label": "1. dabība: Pierakstieties (jauns logs)",
+    "step1_desc": "Jums parādīsies jauns logs, lai pieteiktos.",
+    "step2_label": "2 dabība: Kopējiet autentifikācijas atslēgu",
+    "step2_desc": "Jums tiks piešķirta autentifikācijas atslēga, kas jākopē.",
+    "step3_label": "3. darbība. Ielīmējiet autentifikācijas atslēgu",
+    "step3_desc": "Ievadiet autentifikācijas atslēgu, lai turpinātu.",
+    "openWindow": "Atveriet jaunu logu, lai atkārtoti autentificētos",
+    "authKey": "Autentifikācijas atslēga",
+    "paste": "Ielīmēt",
+    "getNewKey": "Ģenerēt jaunu atslēgu",
+    "hide": "Paslēpt",
+    "show": "Rādīt",
+    "errors": {
+      "clipboard": "Neizdevās nolasīt no starpliktuves",
+      "authKey": "Nepieciešama derīga autentifikācijas atslēga"
+    }
+  },
+  "usersTable": {
+    "searchMembers": "Meklēt dalībniekus šajā sarakstā",
+    "memberDetails": "Dalībnieka informācija pieteikšanās nodrošinātāja maiņas darbībai",
+    "optional": "(pēc izvēles)",
+    "fieldErrors": "Lauka kļūdas",
+    "noErrors": "Nav nevienas kļūdas",
+    "noData": "Dati nav pieejami",
+    "noMembersMatch": "Neviens dalībnieks neatbilst meklēšanas kritērijiem",
+    "togglePassword": "Pārslēdziet paroles redzamību",
+    "memberCount": "{start} - {end} no {total}",
+    "errors": {
+      "email": "E-pasts ir jānorāda obligāti",
+      "username": "ArcGIS lietotājvārds ir nepieciešams",
+      "password": "Pagaidu parole ir nepieciešama",
+      "samlId": "SAML ID ir nepieciešams",
+      "oidcId": "OIDC ID ir nepieciešams"
+    }
+  },
+  "review": {
+    "heading": "Pārskatīt izmaiņas",
+    "loginsWillChange": "Šie konti mainīsies no {fromLogin} uz {toLogin}",
+    "downloadCsv": "Lejupielādēt izmaiņu CSV",
+    "providerTypes": {
+      "enterprise": "SAML pieteikšanās",
+      "oidc": "OpenID Connect pieteikšanās",
+      "arcgis": "ArcGIS konta pieteikšanās"
+    }
+  }
+}

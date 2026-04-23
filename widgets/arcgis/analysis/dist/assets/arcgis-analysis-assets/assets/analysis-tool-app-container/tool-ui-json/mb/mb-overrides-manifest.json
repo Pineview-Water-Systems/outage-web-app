@@ -1,0 +1,1 @@
+{"overrides":["aggregatepoints","calculatecompositeindex","calculatefield","createbuffers","createdrivetimeareas","dissolveboundaries","enrichlayer","filterbyattribute","findhotspots","findoutliers","findpointclusters","findsimilarlocations","generatetessellations","interpolatepoints","joinfeatures","mergelayers","overlaylayers","planroutes","summarizenearby","summarizewithin"]}
